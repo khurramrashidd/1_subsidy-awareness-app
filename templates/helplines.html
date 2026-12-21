@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% from "_icons.html" import icon %}
+{% block title %}{{ t('helplines_title') }} · {{ APP_NAME }}{% endblock %}
+{% block content %}
+<section class="pagehead"><div class="wrap"><h1>{{ t('helplines_title') }}</h1><p class="lead">{{ t('helplines_sub') }}</p></div></section>
+<div class="wrap section">
+  <p class="fraud">{{ icon('alert', 18) }} {{ t('fraud_warning') }}</p>
+  <div class="hl-grid">
+    {% for h in lines %}
+    <a class="card hl hl-{{ h.group }}" href="tel:{{ h.tel }}">
+      <span class="hl-num" dir="ltr">{{ h.number }}</span>
+      <span class="hl-name">{{ h.name }}</span>
+      <span class="hl-call">{{ icon('phone', 16) }} {{ t('call') }}</span>
+    </a>
+    {% endfor %}
+  </div>
+</div>
+{% endblock %}

@@ -1,0 +1,46 @@
+{% extends "base.html" %}
+{% from "_icons.html" import icon %}
+{% block title %}{{ t('nav_schemes') }} · {{ APP_NAME }}{% endblock %}
+{% block content %}
+<section class="pagehead">
+  <div class="wrap">
+    <h1>{{ t('nav_schemes') }}</h1>
+    <form class="searchbox" action="/schemes" method="get" role="search" data-live-search>
+      <label class="sr" for="q">{{ t('search_btn') }}</label>
+      <input id="q" name="q" type="search" value="{{ q }}" placeholder="{{ t('search_placeholder') }}" autocomplete="off">
+      <button class="iconbtn" type="button" data-voice-for="q" title="{{ t('voice_btn') }}" aria-label="{{ t('voice_btn') }}">{{ icon('mic', 20) }}</button>
+      <button class="btn btn-amber" type="submit">{{ icon('search', 18) }} {{ t('search_btn') }}</button>
+      <input type="hidden" name="cat" value="{{ cat }}"><input type="hidden" name="for" value="{{ aud }}">
+      <input type="hidden" name="kind" value="{{ kind }}"><input type="hidden" name="mode" value="{{ mode }}">
+    </form>
+  </div>
+</section>
+<div class="wrap layout-filters">
+  <aside class="filters" aria-label="{{ t('filters_title') }}">
+    <details open>
+      <summary>{{ t('filters_title') }}</summary>
+      <form method="get" action="/schemes" data-filter-form>
+        <input type="hidden" name="q" value="{{ q }}">
+        <fieldset><legend>{{ t('filter_category') }}</legend>
+          <label><input type="radio" name="cat" value="" {{ 'checked' if not cat }}> {{ t('filter_all') }}</label>
+          {% for c in CATEGORIES %}<label><input type="radio" name="cat" value="{{ c }}" {{ 'checked' if c == cat }}> {{ t('cat_' ~ c) }}</label>{% endfor %}
+        </fieldset>
+        <fieldset><legend>{{ t('filter_for') }}</legend>
+          <label><input type="radio" name="for" value="" {{ 'checked' if not aud }}> {{ t('filter_all') }}</label>
+          {% for a in AUDIENCES %}<label><input type="radio" name="for" value="{{ a }}" {{ 'checked' if a == aud }}> {{ t('aud_' ~ a) }}</label>{% endfor %}
+        </fieldset>
+        <fieldset><legend>{{ t('filter_kind') }}</legend>
+          <label><input type="radio" name="kind" value="" {{ 'checked' if not kind }}> {{ t('filter_all') }}</label>
+          {% for k in KINDS %}<label><input type="radio" name="kind" value="{{ k }}" {{ 'checked' if k == kind }}> {{ t('kind_' ~ k) }}</label>{% endfor %}
+        </fieldset>
+        <fieldset><legend>{{ t('filter_mode') }}</legend>
+          <label><input type="radio" name="mode" value="" {{ 'checked' if not mode }}> {{ t('filter_all') }}</label>
+          {% for m in MODES %}<label><input type="radio" name="mode" value="{{ m }}" {{ 'checked' if m == mode }}> {{ t('mode_' ~ m) }}</label>{% endfor %}
+        </fieldset>
+        <div class="row"><button class="btn btn-small" type="submit">{{ t('apply_filters') }}</button> <a class="btn btn-ghost btn-small" href="/schemes">{{ t('reset') }}</a></div>
+      </form>
+    </details>
+  </aside>
+  <section id="results" aria-live="polite">{% include "_results.html" %}</section>
+</div>
+{% endblock %}

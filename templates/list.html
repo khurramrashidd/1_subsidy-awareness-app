@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+{% from "_icons.html" import icon %}
+{% from "_card.html" import card with context %}
+{% block title %}{{ t('saved_title') if saved else t('list_title') }} · {{ APP_NAME }}{% endblock %}
+{% block content %}
+<section class="pagehead">
+  <div class="wrap">
+    <h1>{{ t('saved_title') if saved else t('list_title') }}</h1>
+    {% if not saved %}<p class="lead">{{ t('list_sub') }}</p>{% endif %}
+    {% if items %}
+    <div class="actions">
+      <a class="btn btn-amber" href="/checklist.pdf?s={{ slugs }}&lang={{ lang }}">{{ icon('download', 18) }} {{ t('res_pdf') }}</a>
+      <a class="btn btn-wa" href="{{ whatsapp(t('list_title') ~ ':', share) }}" rel="noopener" target="_blank">{{ icon('whatsapp', 18) }} {{ t('whatsapp_btn') }}</a>
+      <button class="btn btn-outline-light" type="button" data-share data-share-url="{{ share }}" data-share-title="{{ t('list_title') }}" data-share-text="{{ APP_NAME }}">{{ icon('share', 18) }} {{ t('share_btn') }}</button>
+      {% if not saved %}<button class="btn btn-outline-light" type="button" data-save-all="{{ slugs }}">{{ icon('bookmark', 18) }} {{ t('save_btn') }}</button>{% endif %}
+    </div>
+    {% endif %}
+  </div>
+</section>
+<div class="wrap">
+  {% if items %}
+  <div class="grid section">{% for s in items %}{{ card(s) }}{% endfor %}</div>
+  {% if docs %}
+  <section class="section card docs-card">
+    <h2>{{ icon('doc', 22) }} {{ t('res_docs_title') }}</h2>
+    <p class="muted">{{ t('res_docs_sub') }}</p>
+    <ul class="doclist cols">{% for d, cnt in docs %}<li><label><input type="checkbox" data-doc="{{ d }}"> {{ t('doc_' ~ d) }} <small class="muted">({{ t('needs_n', n=cnt) }})</small></label></li>{% endfor %}</ul>
+  </section>
+  {% endif %}
+  {% else %}
+  <div class="empty section"><p>{{ t('saved_empty') }}</p><a class="btn" href="/schemes">{{ t('nav_schemes') }}</a></div>
+  {% endif %}
+</div>
+{% endblock %}

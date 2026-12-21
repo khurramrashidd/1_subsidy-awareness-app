@@ -1,0 +1,23 @@
+{% from "_icons.html" import icon %}
+{# One scheme card. Needs: s; optional: result (eligibility.Result) #}
+{% macro card(s, result=None) -%}
+<article class="card scheme-card cat-{{ s.category }}" data-slug="{{ s.slug }}">
+  <div class="card-top">
+    <span class="cat-pill">{{ icon(s.category, 15) }} {{ t('cat_' ~ s.category) }}</span>
+    <span class="kind-pill">{{ t('kind_' ~ s.kind) }}</span>
+    {% if s.note %}<span class="note-pill" title="{{ s.note }}">{{ t('changed_note') }}</span>{% endif %}
+  </div>
+  <h3><a href="/scheme/{{ s.slug }}">{{ tr(s, 'name') }}</a></h3>
+  <p class="short">{{ tr(s, 'short') }}</p>
+  {% if result %}
+    {% if result.passed %}<div class="why"><b>{{ t('why') }}:</b><ul>{% for r in result.passed[:4] %}<li class="ok">{{ icon('check', 14) }} {{ reason(r) }}</li>{% endfor %}</ul></div>{% endif %}
+    {% if result.unknown %}<div class="why"><b>{{ t('missing') }}:</b><ul>{% for r in result.unknown[:3] %}<li class="unk">{{ icon('help', 14) }} {{ reason(r) }}</li>{% endfor %}</ul></div>{% endif %}
+    {% if result.failed %}<div class="why"><ul>{% for r in result.failed[:3] %}<li class="bad">{{ icon('alert', 14) }} {{ reason(r) }}</li>{% endfor %}</ul></div>{% endif %}
+  {% endif %}
+  <div class="card-actions">
+    <a class="btn btn-small" href="/scheme/{{ s.slug }}">{{ t('view_details') }} {{ icon('arrow', 16, 'flip-rtl') }}</a>
+    <button class="chipbtn" type="button" data-save="{{ s.slug }}" aria-pressed="false">{{ icon('bookmark', 16) }}<span>{{ t('save_btn') }}</span></button>
+    <label class="chipbtn"><input type="checkbox" data-compare="{{ s.slug }}"> {{ t('compare_add') }}</label>
+  </div>
+</article>
+{%- endmacro %}

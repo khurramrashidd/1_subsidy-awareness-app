@@ -1,0 +1,94 @@
+{% extends "base.html" %}
+{% from "_icons.html" import icon %}
+{% from "_card.html" import card with context %}
+{% block title %}{{ tr(s, 'name') }} · {{ APP_NAME }}{% endblock %}
+{% block description %}{{ tr(s, 'short') }}{% endblock %}
+{% block content %}
+<section class="pagehead scheme-head cat-{{ s.category }}">
+  <div class="wrap">
+    <p class="crumbs"><a href="/schemes">{{ t('nav_schemes') }}</a> / <a href="/schemes?cat={{ s.category }}">{{ t('cat_' ~ s.category) }}</a></p>
+    <h1 id="scheme-title">{{ tr(s, 'name') }}</h1>
+    {% if lang != 'en' %}<p class="en-name" lang="en" dir="ltr">{{ s.name.en }}</p>{% endif %}
+    <p class="lead" id="scheme-short">{{ tr(s, 'short') }}</p>
+    <div class="pills">
+      <span class="cat-pill">{{ icon(s.category, 15) }} {{ t('cat_' ~ s.category) }}</span>
+      <span class="kind-pill">{{ t('kind_' ~ s.kind) }}</span>
+      <span class="kind-pill">{{ t('mode_' ~ s.mode) }}</span>
+      {% for a in s.audiences %}<a class="chip chip-light" href="/schemes?for={{ a }}">{{ t('aud_' ~ a) }}</a>{% endfor %}
+    </div>
+    <div class="actions">
+      <a class="btn btn-amber" href="{{ s.apply_link }}" rel="noopener" target="_blank">{{ t('apply_now') }} {{ icon('external', 16) }}</a>
+      {% if s.apply_link != s.official_link %}<a class="btn btn-white" href="{{ s.official_link }}" rel="noopener" target="_blank">{{ t('official_site') }} {{ icon('external', 16) }}</a>{% endif %}
+      <button class="btn btn-outline-light" type="button" data-save="{{ s.slug }}" aria-pressed="false">{{ icon('bookmark', 18) }}<span>{{ t('save_btn') }}</span></button>
+      <button class="btn btn-outline-light" type="button" data-speak="#scheme-read" data-speak-lang="{{ speech_lang }}">{{ icon('speaker', 18) }}<span>{{ t('listen_btn') }}</span></button>
+    </div>
+  </div>
+</section>
+
+<div class="wrap scheme-body">
+  <div class="scheme-main">
+    {% if s.note %}<div class="notice">{{ icon('alert', 20) }}<div><b>{{ t('sec_note') }}</b><p lang="en" dir="ltr">{{ s.note }}</p></div></div>{% endif %}
+    {% if lang != 'en' %}<p class="muted small">{{ t('details_english_note') }}</p>{% endif %}
+    <div id="scheme-read" hidden>{{ tr(s, 'name') }}. {{ tr(s, 'short') }}</div>
+
+    <section class="block">
+      <h2>{{ icon('rupee', 20) }} {{ t('sec_benefit') }}</h2>
+      <p lang="en" dir="ltr">{{ s.benefit }}</p>
+    </section>
+    <section class="block">
+      <h2>{{ icon('women', 20) }} {{ t('sec_who') }}</h2>
+      <p lang="en" dir="ltr">{{ s.who }}</p>
+      {% if s.not_for %}<h3>{{ t('sec_not_for') }}</h3><ul class="dash" lang="en" dir="ltr">{% for x in s.not_for %}<li>{{ x }}</li>{% endfor %}</ul>{% endif %}
+      <a class="btn btn-small" href="/check">{{ t('check_my_eligibility') }} {{ icon('arrow', 16, 'flip-rtl') }}</a>
+    </section>
+    <section class="block">
+      <h2>{{ icon('doc', 20) }} {{ t('sec_documents') }}</h2>
+      {% if s.documents %}
+      <ul class="doclist">{% for d in s.documents %}<li><label><input type="checkbox" data-doc="{{ d }}"> {{ t('doc_' ~ d) }}</label></li>{% endfor %}</ul>
+      {% else %}<p>{{ t('no_documents') }}</p>{% endif %}
+    </section>
+    <section class="block">
+      <h2>{{ icon('check', 20) }} {{ t('sec_steps') }}</h2>
+      <ol class="numbered" lang="en" dir="ltr">{% for step in s.steps %}<li>{{ step }}</li>{% endfor %}</ol>
+    </section>
+  </div>
+
+  <aside class="scheme-side">
+    <div class="card side-card">
+      {% if s.helpline %}<p><b>{{ t('helpline') }}</b><br>{% for n in s.helpline.split(' / ') %}{% set num = n.split(' (')[0] %}<a class="tel" href="tel:{{ num|replace('-', '') }}">{{ icon('phone', 16) }} <bdi dir="ltr">{{ n }}</bdi></a><br>{% endfor %}</p>{% endif %}
+      <p><b>{{ t('sec_ministry') }}</b><br><span lang="en" dir="ltr">{{ s.ministry }}</span></p>
+      <p><b>{{ t('last_checked') }}</b><br>{{ s.checked }}</p>
+      <hr>
+      <a class="btn btn-block" href="/checklist.pdf?s={{ s.slug }}&lang={{ lang }}">{{ icon('download', 18) }} {{ t('download_checklist') }}</a>
+      <a class="btn btn-block btn-wa" href="{{ whatsapp(share_text, share) }}" rel="noopener" target="_blank">{{ icon('whatsapp', 18) }} {{ t('whatsapp_btn') }}</a>
+      <button class="btn btn-block btn-ghost" type="button" data-share data-share-url="{{ share }}" data-share-title="{{ tr(s, 'name') }}" data-share-text="{{ tr(s, 'short') }}">{{ icon('share', 18) }} {{ t('share_btn') }}</button>
+      <label class="chipbtn"><input type="checkbox" data-compare="{{ s.slug }}"> {{ t('compare_add') }}</label>
+    </div>
+
+    <div class="card side-card" id="feedback">
+      <h3>{{ t('feedback_title') }}</h3>
+      {% if request.args.get('thanks') %}<p class="ok-text">{{ t('feedback_thanks') }}</p>{% else %}
+      <form method="post" action="/feedback" data-feedback>
+        <input type="hidden" name="slug" value="{{ s.slug }}">
+        <div class="row">
+          <button class="chipbtn" name="kind" value="helpful">{{ t('feedback_helpful') }}</button>
+          <button class="chipbtn" name="kind" value="not_helpful">{{ t('feedback_not') }}</button>
+        </div>
+        <details><summary>{{ t('feedback_wrong') }}</summary>
+          <textarea name="message" maxlength="500" rows="3" placeholder="{{ t('feedback_msg_ph') }}"></textarea>
+          <button class="btn btn-small" name="kind" value="wrong_info">{{ t('feedback_send') }}</button>
+        </details>
+        <p class="ok-text" data-feedback-done hidden>{{ t('feedback_thanks') }}</p>
+      </form>{% endif %}
+    </div>
+  </aside>
+</div>
+
+{% if related %}
+<section class="wrap section">
+  <h2>{{ t('related_title') }}</h2>
+  <div class="grid">{% for r in related %}{{ card(r) }}{% endfor %}</div>
+</section>
+{% endif %}
+<script type="application/ld+json">{{ {"@context": "https://schema.org", "@type": "GovernmentService", "name": s.name.en, "description": s.short.en, "serviceOperator": {"@type": "GovernmentOrganization", "name": s.ministry}, "url": s.official_link, "areaServed": "IN"}|tojson }}</script>
+{% endblock %}

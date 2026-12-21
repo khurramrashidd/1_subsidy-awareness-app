@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+{% from "_icons.html" import icon %}
+{% block title %}API & MCP · {{ APP_NAME }}{% endblock %}
+{% block content %}
+<section class="pagehead"><div class="wrap"><h1>{{ t('nav_api') }}</h1><p class="lead">{{ t('about_dev_d') }}</p></div></section>
+<div class="wrap section dev" lang="en" dir="ltr">
+  <section class="block">
+    <h2>JSON API</h2>
+    <p>Free, no key, CORS open. Add <code>?lang=hi</code> or <code>?lang=ur</code> for translated names and summaries.</p>
+    <table class="compare api-table">
+      <thead><tr><th>Method</th><th>Path</th><th>What it does</th></tr></thead>
+      <tbody>
+        <tr><td>GET</td><td><a href="/api/schemes"><code>/api/schemes</code></a></td><td>All schemes. Filters: <code>cat</code>, <code>for</code>, <code>kind</code>, <code>mode</code>, or <code>slugs=a,b</code></td></tr>
+        <tr><td>GET</td><td><a href="/api/schemes/pm-kisan"><code>/api/schemes/&lt;slug&gt;</code></a></td><td>One scheme with documents, steps and rules</td></tr>
+        <tr><td>GET</td><td><a href="/api/search?q=kisan%20pension"><code>/api/search?q=...</code></a></td><td>Typo-tolerant search (English, Hindi, Urdu, Hinglish)</td></tr>
+        <tr><td>GET</td><td><a href="/api/categories"><code>/api/categories</code></a></td><td>Categories with counts</td></tr>
+        <tr><td>POST</td><td><code>/api/eligibility</code></td><td>Profile in, matching schemes with reasons out</td></tr>
+        <tr><td>POST</td><td><code>/api/ask</code></td><td><code>{"question": "...", "lang": "hi"}</code>, grounded AI answer</td></tr>
+        <tr><td>GET</td><td><a href="/api/helplines"><code>/api/helplines</code></a></td><td>National helplines</td></tr>
+        <tr><td>POST</td><td><code>/search</code></td><td>Old endpoint from version 1: <code>{"keyword": "..."}</code></td></tr>
+      </tbody>
+    </table>
+    <h3>Eligibility example</h3>
+<pre><code>curl -X POST {{ APP_URL }}/api/eligibility -H "Content-Type: application/json" \
+  -d '{"age": 34, "gender": "female", "area": "rural", "income": 150000,
+       "roles": ["farmer"], "flags": ["has_land", "ration_card"], "flags_known": true}'</code></pre>
+    <h3>Old <code>/search</code> response (still the same shape)</h3>
+<pre><code>{{ [example]|tojson(indent=2) }}</code></pre>
+  </section>
+  <section class="block">
+    <h2>MCP server</h2>
+    <p>Use the same scheme data from Claude Desktop, Claude Code, VS Code, Cursor or any MCP app. Tools:
+      <code>search_schemes</code>, <code>get_scheme</code>, <code>check_eligibility</code>, <code>list_categories</code>,
+      <code>document_checklist</code>, <code>helplines</code>.</p>
+<pre><code>git clone {{ REPO_URL }}
+cd 1_subsidy-awareness-app
+pip install -r requirements.txt
+python mcp_server.py            # stdio
+python mcp_server.py --http     # http://127.0.0.1:8000/mcp</code></pre>
+    <p>Claude Desktop config:</p>
+<pre><code>{"mcpServers": {"subsidysaathi": {"command": "python", "args": ["/full/path/to/1_subsidy-awareness-app/mcp_server.py"]}}}</code></pre>
+  </section>
+</div>
+{% endblock %}

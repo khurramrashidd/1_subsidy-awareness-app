@@ -1,0 +1,70 @@
+{% extends "base.html" %}
+{% from "_icons.html" import icon %}
+{% from "_card.html" import card with context %}
+{% block title %}{{ t('res_title') }} · {{ APP_NAME }}{% endblock %}
+{% block content %}
+{% set n = groups.likely|length + groups.maybe|length %}
+<section class="pagehead">
+  <div class="wrap">
+    <h1>{{ t('res_title') }}</h1>
+    <p class="lead">{{ t('res_sub', n=n) }}</p>
+    {% if slugs %}
+    <div class="actions">
+      <a class="btn btn-amber" href="/checklist.pdf?s={{ slugs }}&lang={{ lang }}">{{ icon('download', 18) }} {{ t('res_pdf') }}</a>
+      <a class="btn btn-wa" href="{{ whatsapp(t('res_title') ~ ':', list_url) }}" rel="noopener" target="_blank">{{ icon('whatsapp', 18) }} {{ t('whatsapp_btn') }}</a>
+      <button class="btn btn-outline-light" type="button" data-share data-share-url="{{ list_url }}" data-share-title="{{ t('res_title') }}" data-share-text="{{ APP_NAME }}">{{ icon('share', 18) }} {{ t('share_btn') }}</button>
+      <button class="btn btn-outline-light" type="button" data-save-all="{{ slugs }}">{{ icon('bookmark', 18) }} {{ t('save_btn') }}</button>
+    </div>
+    <p class="small on-dark">{{ t('res_share_d') }}</p>
+    {% endif %}
+  </div>
+</section>
+
+<div class="wrap">
+  {% if not n %}<div class="empty"><p>{{ t('res_none') }}</p></div>{% endif %}
+
+  {% if groups.likely %}
+  <section class="section">
+    <h2 class="group-h likely">{{ icon('check', 22) }} {{ t('res_likely') }} <span class="count-pill">{{ groups.likely|length }}</span></h2>
+    <p class="muted">{{ t('res_likely_d') }}</p>
+    <div class="grid">{% for r in groups.likely %}{{ card(r.scheme, r) }}{% endfor %}</div>
+  </section>
+  {% endif %}
+
+  {% if groups.maybe %}
+  <section class="section">
+    <h2 class="group-h maybe">{{ icon('help', 22) }} {{ t('res_maybe') }} <span class="count-pill">{{ groups.maybe|length }}</span></h2>
+    <p class="muted">{{ t('res_maybe_d') }}</p>
+    <div class="grid">{% for r in groups.maybe %}{{ card(r.scheme, r) }}{% endfor %}</div>
+  </section>
+  {% endif %}
+
+  {% if docs %}
+  <section class="section card docs-card">
+    <h2>{{ icon('doc', 22) }} {{ t('res_docs_title') }}</h2>
+    <p class="muted">{{ t('res_docs_sub') }}</p>
+    <ul class="doclist cols">{% for d, cnt in docs %}<li><label><input type="checkbox" data-doc="{{ d }}"> {{ t('doc_' ~ d) }} <small class="muted">({{ t('needs_n', n=cnt) }})</small></label></li>{% endfor %}</ul>
+  </section>
+  {% endif %}
+
+  {% if groups.open %}
+  <section class="section">
+    <h2 class="group-h open">{{ icon('globe', 22) }} {{ t('res_open') }} <span class="count-pill">{{ groups.open|length }}</span></h2>
+    <p class="muted">{{ t('res_open_d') }}</p>
+    <div class="grid">{% for r in groups.open %}{{ card(r.scheme) }}{% endfor %}</div>
+  </section>
+  {% endif %}
+
+  {% if groups.no %}
+  <details class="section notmatched">
+    <summary>{{ t('show_not_matched', n=groups.no|length) }}</summary>
+    <ul class="nomatch">{% for r in groups.no %}<li><a href="/scheme/{{ r.scheme.slug }}">{{ tr(r.scheme, 'name') }}</a> <span class="muted">· {{ reason(r.failed[0]) }}</span></li>{% endfor %}</ul>
+  </details>
+  {% endif %}
+
+  <details class="section card">
+    <summary><b>{{ t('edit_answers') }}</b></summary>
+    {% include "_form.html" %}
+  </details>
+</div>
+{% endblock %}

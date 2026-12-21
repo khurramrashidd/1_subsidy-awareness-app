@@ -1,0 +1,13 @@
+{% from "_card.html" import card with context %}{% from "_icons.html" import icon %}
+<p class="count">{{ t('results_count', n=items|length) }}</p>
+{% if items %}
+<div class="grid">{% for s in items %}{{ card(s) }}{% endfor %}</div>
+{% else %}
+<div class="empty">
+  <p>{{ t('no_results') }}</p>
+  {% if fallback %}<p class="row">
+    <a class="btn btn-small" href="{{ fallback[0].official_link }}" rel="noopener" target="_blank">{{ t('search_myscheme') }} {{ icon('external', 16) }}</a>
+    <a class="btn btn-ghost btn-small" href="{{ fallback[1].official_link }}" rel="noopener" target="_blank">{{ t('search_google') }} {{ icon('external', 16) }}</a>
+  </p>{% endif %}
+</div>
+{% endif %}

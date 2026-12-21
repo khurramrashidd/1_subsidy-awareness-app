@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% from "_icons.html" import icon %}
+{% block title %}{{ t('saved_title') }} · {{ APP_NAME }}{% endblock %}
+{% block content %}
+<section class="pagehead"><div class="wrap"><h1>{{ t('saved_title') }}</h1></div></section>
+<div class="wrap">
+  <div class="empty section" data-saved-empty data-saved-page><p>{{ t('saved_empty') }}</p><a class="btn" href="/schemes">{{ t('nav_schemes') }}</a></div>
+</div>
+{% endblock %}
+{% block scripts %}{% endblock %}

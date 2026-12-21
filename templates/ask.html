@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% from "_icons.html" import icon %}
+{% block title %}{{ t('ask_title') }} · {{ APP_NAME }}{% endblock %}
+{% block content %}
+<section class="pagehead"><div class="wrap"><h1>{{ t('ask_title') }}</h1><p class="lead">{{ t('ask_sub') }}</p></div></section>
+<div class="wrap narrow">
+  <div class="chat" data-chat data-you="{{ t('you') }}" data-thinking="{{ t('ask_thinking') }}" data-error="{{ t('ask_error') }}" data-short="{{ t('ask_short') }}" data-used="{{ t('ask_schemes_used') }}">
+    <div class="chat-log" data-chat-log aria-live="polite"></div>
+    <div class="examples" data-examples>
+      <p class="muted">{{ t('ask_examples') }}</p>
+      <div class="chips">{% for k in ['ask_ex_1', 'ask_ex_2', 'ask_ex_3', 'ask_ex_4'] %}<button type="button" class="chip" data-example>{{ t(k) }}</button>{% endfor %}</div>
+    </div>
+    <form class="chat-form" data-chat-form>
+      <label class="sr" for="ask-q">{{ t('ask_title') }}</label>
+      <textarea id="ask-q" name="q" rows="2" maxlength="600" placeholder="{{ t('ask_ph') }}" required>{{ q }}</textarea>
+      <div class="chat-form-btns">
+        <button class="iconbtn" type="button" data-voice-for="ask-q" title="{{ t('voice_btn') }}" aria-label="{{ t('voice_btn') }}">{{ icon('mic', 20) }}</button>
+        <button class="btn btn-amber" type="submit">{{ icon('chat', 18) }} {{ t('ask_send') }}</button>
+      </div>
+    </form>
+    <p class="small muted">{{ t('ask_wait_note') }}</p>
+    <p class="small notice-lite">{{ icon('alert', 16) }} {{ t('ask_disclaimer') }}</p>
+  </div>
+</div>
+{% endblock %}

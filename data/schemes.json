@@ -1,0 +1,4176 @@
+{
+ "version": 1,
+ "updated": "2026-12-16",
+ "schemes": [
+  {
+   "slug": "pm-kisan",
+   "category": "agriculture",
+   "legacy_ids": [
+    1
+   ],
+   "kind": "cash",
+   "checked": "2026-12-16",
+   "name": {
+    "en": "PM-KISAN (PM Kisan Samman Nidhi)",
+    "hi": "पीएम-किसान (प्रधानमंत्री किसान सम्मान निधि)",
+    "ur": "پی ایم کسان (پردھان منتری کسان سمان ندھی)"
+   },
+   "short": {
+    "en": "₹6,000 a year, paid straight to the bank account of landholding farmer families.",
+    "hi": "ज़मीन वाले किसान परिवारों के बैंक खाते में सीधे ₹6,000 सालाना।",
+    "ur": "زمین والے کسان خاندانوں کے بینک کھاتے میں براہ راست سالانہ ₹6,000۔"
+   },
+   "ministry": "Ministry of Agriculture & Farmers Welfare",
+   "benefit": "₹6,000 a year in three instalments of ₹2,000 each, by direct bank transfer (DBT).",
+   "who": "Farmer families who own cultivable land in their name.",
+   "not_for": [
+    "Income tax payers",
+    "Serving or retired government employees (except Group D / MTS)",
+    "Professionals such as doctors, engineers, lawyers, CAs who are registered and practising",
+    "Pensioners with a monthly pension of ₹10,000 or more",
+    "Holders of constitutional posts"
+   ],
+   "documents": [
+    "aadhaar",
+    "land",
+    "bank",
+    "mobile"
+   ],
+   "steps": [
+    "Register on pmkisan.gov.in (New Farmer Registration) or at a Common Service Centre (CSC).",
+    "Complete e-KYC with Aadhaar OTP, face authentication or biometrics.",
+    "Make sure your bank account is linked to Aadhaar for DBT.",
+    "Check 'Know Your Status' on the portal before each instalment."
+   ],
+   "official_link": "https://pmkisan.gov.in/",
+   "helpline": "155261 / 1800-115-526",
+   "rules": {
+    "roles_any": [
+     "farmer"
+    ],
+    "flags_all": [
+     "has_land"
+    ],
+    "flags_none": [
+     "income_tax_payer",
+     "govt_employee"
+    ]
+   },
+   "tags": [
+    "kisan",
+    "farmer",
+    "6000",
+    "samman nidhi",
+    "किसान",
+    "کسان",
+    "kheti",
+    "income support"
+   ],
+   "apply_link": "https://pmkisan.gov.in/",
+   "note": "",
+   "mode": "online"
+  },
+  {
+   "slug": "pmfby",
+   "category": "agriculture",
+   "legacy_ids": [
+    4
+   ],
+   "kind": "insurance",
+   "checked": "2026-06-30",
+   "name": {
+    "en": "PM Fasal Bima Yojana (Crop Insurance)",
+    "hi": "प्रधानमंत्री फसल बीमा योजना",
+    "ur": "پردھان منتری فصل بیمہ یوجنا"
+   },
+   "short": {
+    "en": "Low-premium insurance for crops lost to drought, flood, pests or disease.",
+    "hi": "सूखा, बाढ़, कीट या रोग से फसल नुकसान पर कम प्रीमियम वाला बीमा।",
+    "ur": "خشک سالی، سیلاب، کیڑوں یا بیماری سے فصل کے نقصان پر کم پریمیم والا بیمہ۔"
+   },
+   "ministry": "Ministry of Agriculture & Farmers Welfare",
+   "benefit": "Farmer pays only 2% of the sum insured for kharif crops, 1.5% for rabi crops and 5% for commercial / horticulture crops; the government pays the rest of the premium.",
+   "who": "All farmers growing notified crops in notified areas, including sharecroppers and tenant farmers.",
+   "not_for": [],
+   "documents": [
+    "aadhaar",
+    "land",
+    "sowing",
+    "bank"
+   ],
+   "steps": [
+    "Apply before the cut-off date for the season through your bank, a CSC, the crop insurance app or pmfby.gov.in.",
+    "Loanee farmers are covered through their bank unless they opt out.",
+    "Report crop loss within 72 hours on the Crop Insurance app or helpline 14447."
+   ],
+   "official_link": "https://pmfby.gov.in/",
+   "helpline": "14447",
+   "rules": {
+    "roles_any": [
+     "farmer"
+    ]
+   },
+   "tags": [
+    "crop insurance",
+    "fasal bima",
+    "फसल बीमा",
+    "فصل بیمہ",
+    "flood",
+    "drought"
+   ],
+   "apply_link": "https://pmfby.gov.in/",
+   "note": "",
+   "mode": "online"
+  },
+  {
+   "slug": "kcc",
+   "category": "agriculture",
+   "kind": "loan",
+   "checked": "2026-12-16",
+   "name": {
+    "en": "Kisan Credit Card (KCC)",
+    "hi": "किसान क्रेडिट कार्ड (केसीसी)",
+    "ur": "کسان کریڈٹ کارڈ (کے سی سی)"
+   },
+   "short": {
+    "en": "Cheap short-term crop loans for farmers, fishers and animal keepers.",
+    "hi": "किसानों, मछुआरों और पशुपालकों के लिए सस्ता अल्पकालिक कृषि ऋण।",
+    "ur": "کسانوں، ماہی گیروں اور مویشی پالنے والوں کے لیے سستا قلیل مدتی زرعی قرض۔"
+   },
+   "ministry": "Ministry of Agriculture & Farmers Welfare / Department of Financial Services",
+   "benefit": "Crop loans at a concessional 7% interest under the Modified Interest Subvention Scheme; timely repayment earns a further 3% incentive (effective 4%). Collateral-free up to ₹2 lakh. Budget 2025-26 announced a higher limit for interest subvention; check your bank for the current limit.",
+   "who": "Farmers (owners, tenants, sharecroppers), self-help groups and joint liability groups, and people in animal husbandry and fisheries.",
+   "not_for": [],
+   "documents": [
+    "aadhaar",
+    "land",
+    "photo",
+    "bank"
+   ],
+   "steps": [
+    "Fill the one-page KCC form (available on pmkisan.gov.in) at your bank branch.",
+    "PM-KISAN beneficiaries can apply through the same bank where they get PM-KISAN money.",
+    "The bank sets your limit from your crops and land; the card works at ATMs and for digital payments."
+   ],
+   "official_link": "https://pmkisan.gov.in/",
+   "mode": "offline",
+   "rules": {
+    "roles_any": [
+     "farmer",
+     "livestock_fisher"
+    ]
+   },
+   "tags": [
+    "credit card",
+    "crop loan",
+    "kcc",
+    "loan",
+    "ऋण",
+    "قرض",
+    "fisheries",
+    "dairy"
+   ],
+   "legacy_ids": [],
+   "helpline": "",
+   "apply_link": "https://pmkisan.gov.in/",
+   "note": ""
+  },
+  {
+   "slug": "pm-kusum",
+   "category": "agriculture",
+   "legacy_ids": [
+    7
+   ],
+   "kind": "subsidy",
+   "checked": "2026-12-16",
+   "name": {
+    "en": "PM-KUSUM (Solar pumps for farmers)",
+    "hi": "पीएम-कुसुम (किसानों के लिए सोलर पंप)",
+    "ur": "پی ایم کسم (کسانوں کے لیے سولر پمپ)"
+   },
+   "short": {
+    "en": "Subsidy for solar irrigation pumps and for solarising grid-connected farm pumps.",
+    "hi": "सोलर सिंचाई पंप लगाने और ग्रिड वाले पंप को सोलर बनाने पर सब्सिडी।",
+    "ur": "سولر آبپاشی پمپ لگانے اور گرڈ والے پمپ کو سولر بنانے پر سبسڈی۔"
+   },
+   "ministry": "Ministry of New and Renewable Energy",
+   "benefit": "Central financial assistance of 30% (50% in north-eastern and hill states) for standalone solar pumps (Component B) and pump solarisation (Component C), with more support from many states.",
+   "who": "Individual farmers, groups of farmers, cooperatives, panchayats and FPOs.",
+   "not_for": [],
+   "documents": [
+    "aadhaar",
+    "land",
+    "bank",
+    "photo"
+   ],
+   "note": "The first phase was due to end in March 2026; the Ministry extended timelines for projects already sanctioned and a second phase (PM-KUSUM 2.0) is being prepared. Ask your state nodal agency whether new applications are open.",
+   "steps": [
+    "Check your state's renewable energy agency on pmkusum.mnre.gov.in.",
+    "Apply on the state portal when applications open and pay the farmer share.",
+    "An empanelled vendor installs the pump; subsidy is adjusted by the state."
+   ],
+   "official_link": "https://pmkusum.mnre.gov.in/",
+   "rules": {
+    "roles_any": [
+     "farmer"
+    ],
+    "flags_all": [
+     "has_land"
+    ]
+   },
+   "tags": [
+    "solar pump",
+    "kusum",
+    "सोलर पंप",
+    "سولر پمپ",
+    "irrigation",
+    "diesel"
+   ],
+   "helpline": "",
+   "apply_link": "https://pmkusum.mnre.gov.in/",
+   "mode": "online"
+  },
+  {
+   "slug": "soil-health-card",
+   "category": "agriculture",
+   "kind": "service",
+   "checked": "2026-06-30",
+   "name": {
+    "en": "Soil Health Card",
+    "hi": "मृदा स्वास्थ्य कार्ड",
+    "ur": "سوائل ہیلتھ کارڈ (مٹی صحت کارڈ)"
+   },
+   "short": {
+    "en": "Free soil test of your field with advice on how much fertiliser to use.",
+    "hi": "खेत की मिट्टी की मुफ्त जांच और सही खाद की सलाह।",
+    "ur": "کھیت کی مٹی کی مفت جانچ اور صحیح کھاد کا مشورہ۔"
+   },
+   "ministry": "Ministry of Agriculture & Farmers Welfare",
+   "benefit": "A card with your soil's nutrient status and crop-wise fertiliser advice, free of cost.",
+   "who": "All farmers.",
+   "not_for": [],
+   "documents": [
+    "aadhaar",
+    "land",
+    "mobile"
+   ],
+   "steps": [
+    "Contact the agriculture department office or Krishi Vigyan Kendra near you.",
+    "Samples are taken from your field; the card can be downloaded from soilhealth.dac.gov.in."
+   ],
+   "official_link": "https://soilhealth.dac.gov.in/",
+   "mode": "offline",
+   "rules": {
+    "roles_any": [
+     "farmer"
+    ]
+   },
+   "tags": [
+    "soil test",
+    "fertiliser",
+    "mitti",
+    "मिट्टी",
+    "مٹی"
+   ],
+   "legacy_ids": [],
+   "helpline": "",
+   "apply_link": "https://soilhealth.dac.gov.in/",
+   "note": ""
+  },
+  {
+   "slug": "pmksy-micro-irrigation",
+   "category": "agriculture",
+   "kind": "subsidy",
+   "checked": "2026-06-30",
+   "name": {
+    "en": "PMKSY - Per Drop More Crop (Drip & sprinkler)",
+    "hi": "पीएमकेएसवाई - पर ड्रॉप मोर क्रॉप (ड्रिप व स्प्रिंकलर)",
+    "ur": "پی ایم کے ایس وائی - پر ڈراپ مور کراپ (ڈرپ اور اسپرنکلر)"
+   },
+   "short": {
+    "en": "Subsidy on drip and sprinkler irrigation sets to save water.",
+    "hi": "पानी बचाने वाले ड्रिप और स्प्रिंकलर सेट पर सब्सिडी।",
+    "ur": "پانی بچانے والے ڈرپ اور اسپرنکلر سیٹ پر سبسڈی۔"
+   },
+   "ministry": "Ministry of Agriculture & Farmers Welfare",
+   "benefit": "Financial help of 55% of the cost for small and marginal farmers and 45% for other farmers (states often add more).",
+   "who": "Farmers with land and a water source.",
+   "not_for": [],
+   "documents": [
+    "aadhaar",
+    "land",
+    "bank",
+    "photo"
+   ],
+   "steps": [
+    "Apply on your state's micro-irrigation / horticulture portal or at the district agriculture office.",
+    "Buy from a registered company; the subsidy reaches your account after inspection."
+   ],
+   "official_link": "https://pmksy.gov.in/",
+   "rules": {
+    "roles_any": [
+     "farmer"
+    ],
+    "flags_all": [
+     "has_land"
+    ]
+   },
+   "tags": [
+    "drip",
+    "sprinkler",
+    "irrigation",
+    "ड्रिप",
+    "سنچائی",
+    "sinchai",
+    "सिंचाई"
+   ],
+   "legacy_ids": [],
+   "helpline": "",
+   "apply_link": "https://pmksy.gov.in/",
+   "note": "",
+   "mode": "online"
+  },
+  {
+   "slug": "pm-kmy",
+   "category": "agriculture",
+   "kind": "pension",
+   "checked": "2026-06-30",
+   "name": {
+    "en": "PM Kisan Maandhan Yojana (Farmer pension)",
+    "hi": "प्रधानमंत्री किसान मानधन योजना (किसान पेंशन)",
+    "ur": "پردھان منتری کسان مان دھن یوجنا (کسان پنشن)"
+   },
+   "short": {
+    "en": "₹3,000 a month pension at 60 for small farmers who join between 18 and 40.",
+    "hi": "18 से 40 वर्ष में जुड़ने वाले छोटे किसानों को 60 के बाद ₹3,000 मासिक पेंशन।",
+    "ur": "18 سے 40 سال میں شامل ہونے والے چھوٹے کسانوں کو 60 کے بعد ماہانہ ₹3,000 پنشن۔"
+   },
+   "ministry": "Ministry of Agriculture & Farmers Welfare",
+   "benefit": "Assured pension of ₹3,000 a month after age 60. You pay ₹55 to ₹200 a month (by age at joining) and the government adds an equal amount.",
+   "who": "Small and marginal farmers with cultivable land up to 2 hectares, aged 18 to 40.",
+   "not_for": [
+    "Members of NPS, ESIC or EPFO schemes",
+    "Income tax payers"
+   ],
+   "documents": [
+    "aadhaar",
+    "land",
+    "bank"
+   ],
+   "steps": [
+    "Visit a CSC with Aadhaar and bank details or self-enrol on maandhan.in.",
+    "The monthly contribution is auto-debited; PM-KISAN money can be used for it."
+   ],
+   "official_link": "https://maandhan.in/",
+   "rules": {
+    "roles_any": [
+     "farmer"
+    ],
+    "age_min": 18,
+    "age_max": 40,
+    "flags_all": [
+     "has_land"
+    ],
+    "flags_none": [
+     "income_tax_payer"
+    ]
+   },
+   "tags": [
+    "pension",
+    "kisan pension",
+    "पेंशन",
+    "پنشن",
+    "maandhan"
+   ],
+   "legacy_ids": [],
+   "helpline": "",
+   "apply_link": "https://maandhan.in/",
+   "note": "",
+   "mode": "online"
+  },
+  {
+   "slug": "e-nam",
+   "category": "agriculture",
+   "kind": "service",
+   "checked": "2026-06-30",
+   "name": {
+    "en": "e-NAM (Online farm market)",
+    "hi": "ई-नाम (ऑनलाइन कृषि मंडी)",
+    "ur": "ای نام (آن لائن زرعی منڈی)"
+   },
+   "short": {
+    "en": "Sell produce online to buyers across mandis, with payment to your bank.",
+    "hi": "उपज को देश भर की मंडियों के खरीदारों को ऑनलाइन बेचें, भुगतान सीधे बैंक में।",
+    "ur": "پیداوار کو ملک بھر کی منڈیوں کے خریداروں کو آن لائن بیچیں، ادائیگی بینک میں۔"
+   },
+   "ministry": "Ministry of Agriculture & Farmers Welfare",
+   "benefit": "Transparent online bidding in more than 1,000 mandis, quality testing and online payment.",
+   "who": "Farmers, FPOs and traders.",
+   "not_for": [],
+   "documents": [
+    "aadhaar",
+    "bank",
+    "mobile"
+   ],
+   "steps": [
+    "Register on enam.gov.in or the e-NAM app, or at the mandi gate.",
+    "Bring produce to an e-NAM mandi for bidding."
+   ],
+   "official_link": "https://enam.gov.in/",
+   "rules": {
+    "roles_any": [
+     "farmer"
+    ]
+   },
+   "tags": [
+    "mandi",
+    "market",
+    "sell crop",
+    "मंडी",
+    "منڈی"
+   ],
+   "legacy_ids": [],
+   "helpline": "",
+   "apply_link": "https://enam.gov.in/",
+   "note": "",
+   "mode": "online"
+  },
+  {
+   "slug": "aif",
+   "category": "agriculture",
+   "kind": "loan",
+   "checked": "2026-06-30",
+   "name": {
+    "en": "Agriculture Infrastructure Fund",
+    "hi": "कृषि अवसंरचना कोष",
+    "ur": "زرعی انفراسٹرکچر فنڈ"
+   },
+   "short": {
+    "en": "3% interest help on loans for warehouses, cold stores and other farm infrastructure.",
+    "hi": "गोदाम, कोल्ड स्टोर और कृषि ढांचे के ऋण पर 3% ब्याज सहायता।",
+    "ur": "گودام، کولڈ اسٹور اور زرعی ڈھانچے کے قرض پر 3% سود میں مدد۔"
+   },
+   "ministry": "Ministry of Agriculture & Farmers Welfare",
+   "benefit": "3% a year interest subvention on loans up to ₹2 crore for up to 7 years, plus credit guarantee.",
+   "who": "Farmers, FPOs, cooperatives, SHGs, agri-entrepreneurs and startups.",
+   "not_for": [],
+   "documents": [
+    "aadhaar",
+    "business_plan",
+    "bank",
+    "land"
+   ],
+   "steps": [
+    "Apply on agriinfra.dac.gov.in with a project report.",
+    "Choose a lending bank; it sanctions the loan."
+   ],
+   "official_link": "https://agriinfra.dac.gov.in/",
+   "rules": {
+    "roles_any": [
+     "farmer",
+     "business_owner",
+     "startup_founder"
+    ]
+   },
+   "tags": [
+    "warehouse",
+    "cold storage",
+    "godown",
+    "गोदाम"
+   ],
+   "legacy_ids": [],
+   "helpline": "",
+   "apply_link": "https://agriinfra.dac.gov.in/",
+   "note": "",
+   "mode": "online"
+  },
+  {
+   "slug": "pkvy",
+   "category": "agriculture",
+   "kind": "subsidy",
+   "checked": "2026-06-30",
+   "name": {
+    "en": "Paramparagat Krishi Vikas Yojana (Organic farming)",
+    "hi": "परंपरागत कृषि विकास योजना (जैविक खेती)",
+    "ur": "پرمپراگت کرشی وکاس یوجنا (نامیاتی کاشتکاری)"
+   },
+   "short": {
+    "en": "Help for farmer groups to move to organic farming and get certified.",
+    "hi": "किसान समूहों को जैविक खेती अपनाने और प्रमाणन के लिए सहायता।",
+    "ur": "کسان گروپوں کو نامیاتی کاشتکاری اپنانے اور سرٹیفکیشن کے لیے مدد۔"
+   },
+   "ministry": "Ministry of Agriculture & Farmers Welfare",
+   "benefit": "Financial help per hectare over three years for organic inputs, certification and marketing, part of it paid directly to farmers.",
+   "who": "Farmers joining a cluster or group for organic farming.",
+   "not_for": [],
+   "documents": [
+    "aadhaar",
+    "land",
+    "bank"
+   ],
+   "steps": [
+    "Contact the district agriculture office to join a PKVY cluster.",
+    "Follow the PGS-India organic certification steps."
+   ],
+   "official_link": "https://pgsindia-ncof.gov.in/",
+   "mode": "offline",
+   "rules": {
+    "roles_any": [
+     "farmer"
+    ]
+   },
+   "tags": [
+    "organic",
+    "jaivik",
+    "जैविक",
+    "نامیاتی",
+    "natural farming"
+   ],
+   "legacy_ids": [],
+   "helpline": "",
+   "apply_link": "https://pgsindia-ncof.gov.in/",
+   "note": ""
+  },
+  {
+   "slug": "nlm",
+   "category": "agriculture",
+   "kind": "subsidy",
+   "checked": "2026-06-30",
+   "name": {
+    "en": "National Livestock Mission (Entrepreneurship)",
+    "hi": "राष्ट्रीय पशुधन मिशन (उद्यमिता)",
+    "ur": "قومی مویشی مشن (کاروبار)"
+   },
+   "short": {
+    "en": "50% capital subsidy to start poultry, goat, sheep, pig or fodder units.",
+    "hi": "मुर्गी, बकरी, भेड़, सूअर या चारा इकाई शुरू करने पर 50% पूंजी सब्सिडी।",
+    "ur": "مرغی، بکری، بھیڑ، سور یا چارہ یونٹ شروع کرنے پر 50% سرمایہ سبسڈی۔"
+   },
+   "ministry": "Department of Animal Husbandry & Dairying",
+   "benefit": "50% capital subsidy on the project, up to a ceiling that depends on the activity, through a bank loan.",
+   "who": "Individuals, SHGs, FPOs, JLGs and companies setting up livestock units.",
+   "not_for": [],
+   "documents": [
+    "aadhaar",
+    "business_plan",
+    "bank",
+    "land",
+    "photo"
+   ],
+   "steps": [
+    "Apply on nlm.udyamimitra.in with a project report.",
+    "The state verifies; a bank sanctions the loan and the subsidy is released."
+   ],
+   "official_link": "https://nlm.udyamimitra.in/",
+   "rules": {
+    "roles_any": [
+     "farmer",
+     "livestock_fisher",
+     "business_owner"
+    ]
+   },
+   "tags": [
+    "poultry",
+    "goat",
+    "dairy",
+    "पशु",
+    "بکری",
+    "murgi",
+    "मुर्गी पालन"
+   ],
+   "legacy_ids": [],
+   "helpline": "",
+   "apply_link": "https://nlm.udyamimitra.in/",
+   "note": "",
+   "mode": "online"
+  },
+  {
+   "slug": "pmmsy",
+   "category": "agriculture",
+   "kind": "subsidy",
+   "checked": "2026-06-30",
+   "name": {
+    "en": "PM Matsya Sampada Yojana (Fisheries)",
+    "hi": "प्रधानमंत्री मत्स्य संपदा योजना",
+    "ur": "پردھان منتری متسیہ سمپدا یوجنا"
+   },
+   "short": {
+    "en": "Subsidy for fish farming, boats, cold chains and fish shops.",
+    "hi": "मछली पालन, नाव, कोल्ड चेन और मछली दुकानों के लिए सब्सिडी।",
+    "ur": "مچھلی پالن، کشتی، کولڈ چین اور مچھلی کی دکانوں کے لیے سبسڈی۔"
+   },
+   "ministry": "Department of Fisheries",
+   "benefit": "Government help of 40% of the unit cost for general beneficiaries and 60% for SC, ST and women.",
+   "who": "Fishers, fish farmers, fish workers, SHGs, FPOs and entrepreneurs.",
+   "not_for": [],
+   "documents": [
+    "aadhaar",
+    "business_plan",
+    "bank",
+    "caste"
+   ],
+   "steps": [
+    "Apply to the district fisheries office or the state fisheries portal.",
+    "Projects are approved in the state's annual plan."
+   ],
+   "official_link": "https://pmmsy.dof.gov.in/",
+   "mode": "offline",
+   "rules": {
+    "roles_any": [
+     "livestock_fisher"
+    ]
+   },
+   "tags": [
+    "fish",
+    "fisheries",
+    "machli",
+    "मछली",
+    "مچھلی",
+    "boat"
+   ],
+   "legacy_ids": [],
+   "helpline": "",
+   "apply_link": "https://pmmsy.dof.gov.in/",
+   "note": ""
+  },
+  {
+   "slug": "pm-jay",
+   "list_based": true,
+   "category": "health",
+   "legacy_ids": [
+    20
+   ],
+   "kind": "insurance",
+   "checked": "2026-12-16",
+   "name": {
+    "en": "Ayushman Bharat PM-JAY",
+    "hi": "आयुष्मान भारत पीएम-जय",
+    "ur": "آیوشمان بھارت پی ایم جے"
+   },
+   "short": {
+    "en": "Free hospital treatment up to ₹5 lakh a year per family at empanelled hospitals.",
+    "hi": "सूचीबद्ध अस्पतालों में प्रति परिवार हर साल ₹5 लाख तक मुफ्त इलाज।",
+    "ur": "منظور شدہ اسپتالوں میں فی خاندان سالانہ ₹5 لاکھ تک مفت علاج۔"
+   },
+   "ministry": "National Health Authority",
+   "benefit": "Cashless, paperless treatment up to ₹5 lakh per family per year for secondary and tertiary care, including 3 days before and 15 days after hospitalisation.",
+   "who": "Poor and vulnerable families identified from SECC 2011 data and later additions, NFSA / AAY families in many states, and all senior citizens aged 70 and above (Ayushman Vay Vandana card).",
+   "not_for": [],
+   "documents": [
+    "aadhaar",
+    "ration",
+    "mobile"
+   ],
+   "steps": [
+    "Check eligibility on beneficiary.nha.gov.in or the Ayushman app, or call 14555.",
+    "Do e-KYC and download your Ayushman card.",
+    "At an empanelled hospital, go to the Ayushman Mitra desk."
+   ],
+   "official_link": "https://pmjay.gov.in/",
+   "apply_link": "https://beneficiary.nha.gov.in/",
+   "helpline": "14555",
+   "rules": {
+    "any_of": [
+     {
+      "flags_all": [
+       "ration_card"
+      ]
+     },
+     {
+      "income_max": 300000
+     },
+     {
+      "age_min": 70
+     }
+    ]
+   },
+   "tags": [
+    "ayushman",
+    "health card",
+    "hospital",
+    "इलाज",
+    "علاج",
+    "5 lakh",
+    "golden card"
+   ],
+   "note": "",
+   "mode": "online"
+  },
+  {
+   "slug": "vay-vandana",
+   "category": "health",
+   "kind": "insurance",
+   "checked": "2026-12-16",
+   "name": {
+    "en": "Ayushman Vay Vandana (Seniors 70+)",
+    "hi": "आयुष्मान वय वंदना (70+ बुज़ुर्ग)",
+    "ur": "آیوشمان وے وندنا (70+ بزرگ)"
+   },
+   "short": {
+    "en": "₹5 lakh free hospital cover for every person aged 70 or more, whatever the income.",
+    "hi": "70 वर्ष या उससे अधिक हर व्यक्ति को आय की परवाह किए बिना ₹5 लाख मुफ्त अस्पताल कवर।",
+    "ur": "70 سال یا اس سے زیادہ ہر شخص کو آمدنی سے قطع نظر ₹5 لاکھ مفت اسپتال کور۔"
+   },
+   "ministry": "National Health Authority",
+   "benefit": "Up to ₹5 lakh a year in free treatment under PM-JAY. Seniors already in a PM-JAY family get an extra top-up of up to ₹5 lakh for themselves.",
+   "who": "All Indian citizens aged 70 and above (age as in Aadhaar), irrespective of income. People with private insurance or ESI can also enrol; CGHS, ECHS and CAPF members must choose one scheme.",
+   "not_for": [],
+   "documents": [
+    "aadhaar",
+    "mobile"
+   ],
+   "steps": [
+    "Enrol on the Ayushman app or beneficiary.nha.gov.in with Aadhaar e-KYC.",
+    "Download the Vay Vandana card and use it at empanelled hospitals."
+   ],
+   "official_link": "https://pmjay.gov.in/",
+   "apply_link": "https://beneficiary.nha.gov.in/",
+   "helpline": "14555",
+   "rules": {
+    "age_min": 70
+   },
+   "tags": [
+    "senior",
+    "70",
+    "old age",
+    "बुज़ुर्ग",
+    "بزرگ",
+    "vay vandana"
+   ],
+   "legacy_ids": [],
+   "note": "",
+   "mode": "online"
+  },
+  {
+   "slug": "jan-aushadhi",
+   "category": "health",
+   "legacy_ids": [
+    3
+   ],
+   "kind": "service",
+   "checked": "2026-06-30",
+   "name": {
+    "en": "PM Bhartiya Janaushadhi Pariyojana (Cheap medicines)",
+    "hi": "प्रधानमंत्री भारतीय जनऔषधि परियोजना (सस्ती दवाएं)",
+    "ur": "پردھان منتری بھارتیہ جن اوشدھی پریوجنا (سستی دوائیں)"
+   },
+   "short": {
+    "en": "Quality generic medicines at Jan Aushadhi Kendras, much cheaper than branded ones.",
+    "hi": "जनऔषधि केंद्रों पर ब्रांडेड से काफी सस्ती गुणवत्तापूर्ण जेनेरिक दवाएं।",
+    "ur": "جن اوشدھی مراکز پر برانڈڈ سے کہیں سستی معیاری جنرک دوائیں۔"
+   },
+   "ministry": "Department of Pharmaceuticals",
+   "benefit": "Generic medicines usually 50% to 90% cheaper than branded medicines, plus low-cost sanitary pads.",
+   "who": "Everyone.",
+   "not_for": [],
+   "documents": [],
+   "steps": [
+    "Find the nearest Kendra on janaushadhi.gov.in or the Jan Aushadhi Sugam app.",
+    "Show your prescription and ask for the generic medicine."
+   ],
+   "official_link": "https://janaushadhi.gov.in/",
+   "helpline": "1800-180-8080",
+   "mode": "offline",
+   "tags": [
+    "medicine",
+    "dawa",
+    "दवा",
+    "دوا",
+    "generic",
+    "pharmacy"
+   ],
+   "rules": {},
+   "apply_link": "https://janaushadhi.gov.in/",
+   "note": ""
+  },
+  {
+   "slug": "jsy",
+   "category": "health",
+   "kind": "cash",
+   "checked": "2026-06-30",
+   "name": {
+    "en": "Janani Suraksha Yojana",
+    "hi": "जननी सुरक्षा योजना",
+    "ur": "جننی سرکشا یوجنا"
+   },
+   "short": {
+    "en": "Cash help for mothers who give birth in a government or accredited hospital.",
+    "hi": "सरकारी या मान्यता प्राप्त अस्पताल में प्रसव पर माताओं को नकद सहायता।",
+    "ur": "سرکاری یا منظور شدہ اسپتال میں زچگی پر ماؤں کو نقد مدد۔"
+   },
+   "ministry": "Ministry of Health & Family Welfare (National Health Mission)",
+   "benefit": "Cash assistance for institutional delivery: in low-performing states ₹1,400 (rural) / ₹1,000 (urban); in other states ₹700 (rural) / ₹600 (urban) for eligible mothers.",
+   "who": "Pregnant women delivering in public health facilities; in high-performing states, BPL and SC/ST women.",
+   "not_for": [],
+   "documents": [
+    "aadhaar",
+    "mcp_card",
+    "bank",
+    "ration"
+   ],
+   "steps": [
+    "Register your pregnancy with the ASHA / ANM worker or nearest health centre.",
+    "Deliver at a government or accredited private hospital; the money comes to your bank."
+   ],
+   "official_link": "https://nhm.gov.in/",
+   "mode": "offline",
+   "rules": {
+    "flags_all": [
+     "pregnant"
+    ]
+   },
+   "tags": [
+    "delivery",
+    "pregnancy",
+    "pregnant",
+    "mother",
+    "प्रसव",
+    "गर्भवती",
+    "زچگی",
+    "حاملہ",
+    "janani"
+   ],
+   "legacy_ids": [],
+   "helpline": "",
+   "apply_link": "https://nhm.gov.in/",
+   "note": ""
+  },
+  {
+   "slug": "jssk",
+   "category": "health",
+   "kind": "service",
+   "checked": "2026-06-30",
+   "name": {
+    "en": "Janani Shishu Suraksha Karyakram (Free delivery)",
+    "hi": "जननी शिशु सुरक्षा कार्यक्रम (मुफ्त प्रसव)",
+    "ur": "جننی شیشو سرکشا کاریہ کرم (مفت زچگی)"
+   },
+   "short": {
+    "en": "Completely free delivery, medicines, tests, food and transport in government hospitals.",
+    "hi": "सरकारी अस्पतालों में पूरी तरह मुफ्त प्रसव, दवा, जांच, भोजन और परिवहन।",
+    "ur": "سرکاری اسپتالوں میں مکمل مفت زچگی، دوا، جانچ، کھانا اور ٹرانسپورٹ۔"
+   },
+   "ministry": "Ministry of Health & Family Welfare",
+   "benefit": "Free normal and caesarean delivery, drugs, diagnostics, diet, blood and transport (home to hospital and back); free care for sick infants up to one year.",
+   "who": "All pregnant women and sick infants in public health facilities.",
+   "not_for": [],
+   "documents": [
+    "mcp_card"
+   ],
+   "steps": [
+    "Go to any government hospital or call 102 / 108 for free ambulance service."
+   ],
+   "official_link": "https://nhm.gov.in/",
+   "helpline": "102 / 108",
+   "mode": "offline",
+   "rules": {
+    "any_of": [
+     {
+      "flags_all": [
+       "pregnant"
+      ]
+     },
+     {
+      "flags_all": [
+       "child_under_6"
+      ]
+     }
+    ]
+   },
+   "tags": [
+    "free delivery",
+    "ambulance",
+    "102",
+    "108",
+    "मुफ्त प्रसव",
+    "pregnant",
+    "गर्भवती",
+    "حاملہ"
+   ],
+   "legacy_ids": [],
+   "apply_link": "https://nhm.gov.in/",
+   "note": ""
+  },
+  {
+   "slug": "pmsma",
+   "category": "health",
+   "kind": "service",
+   "checked": "2026-06-30",
+   "name": {
+    "en": "PM Surakshit Matritva Abhiyan",
+    "hi": "प्रधानमंत्री सुरक्षित मातृत्व अभियान",
+    "ur": "پردھان منتری سرکشت ماتریتو ابھیان"
+   },
+   "short": {
+    "en": "Free check-up by a doctor for pregnant women on the 9th of every month.",
+    "hi": "हर महीने की 9 तारीख को गर्भवती महिलाओं की डॉक्टर से मुफ्त जांच।",
+    "ur": "ہر مہینے کی 9 تاریخ کو حاملہ خواتین کا ڈاکٹر سے مفت معائنہ۔"
+   },
+   "ministry": "Ministry of Health & Family Welfare",
+   "benefit": "Free antenatal check-up, tests and counselling in the 2nd and 3rd trimester at government facilities.",
+   "who": "Pregnant women.",
+   "not_for": [],
+   "documents": [
+    "mcp_card"
+   ],
+   "steps": [
+    "Visit the nearest government health facility on the 9th of the month."
+   ],
+   "official_link": "https://pmsma.mohfw.gov.in/",
+   "mode": "offline",
+   "rules": {
+    "flags_all": [
+     "pregnant"
+    ]
+   },
+   "tags": [
+    "antenatal",
+    "checkup",
+    "pregnant",
+    "गर्भवती",
+    "حاملہ"
+   ],
+   "legacy_ids": [],
+   "helpline": "",
+   "apply_link": "https://pmsma.mohfw.gov.in/",
+   "note": ""
+  },
+  {
+   "slug": "pmmvy",
+   "category": "health",
+   "legacy_ids": [
+    18
+   ],
+   "kind": "cash",
+   "checked": "2026-06-30",
+   "name": {
+    "en": "PM Matru Vandana Yojana",
+    "hi": "प्रधानमंत्री मातृ वंदना योजना",
+    "ur": "پردھان منتری ماتر وندنا یوجنا"
+   },
+   "short": {
+    "en": "₹5,000 for the first child and ₹6,000 if the second child is a girl, for pregnant and nursing mothers.",
+    "hi": "पहले बच्चे पर ₹5,000 और दूसरी संतान बेटी होने पर ₹6,000 मातृत्व सहायता।",
+    "ur": "پہلے بچے پر ₹5,000 اور دوسری اولاد بیٹی ہونے پر ₹6,000 زچگی امداد۔"
+   },
+   "ministry": "Ministry of Women & Child Development",
+   "benefit": "₹5,000 in two instalments for the first child; ₹6,000 in one instalment after birth if the second child is a girl. Paid by DBT.",
+   "who": "Pregnant women and lactating mothers, for example women with income under ₹8 lakh, SC/ST, women with disability, BPL ration card holders, e-Shram card holders, Ayushman card holders, MGNREGA job card holders, KISAN beneficiary women and ASHA / Anganwadi workers.",
+   "not_for": [
+    "Women in regular government or PSU jobs, or already receiving similar paid maternity benefit"
+   ],
+   "documents": [
+    "aadhaar",
+    "mcp_card",
+    "bank",
+    "income",
+    "birth_cert"
+   ],
+   "steps": [
+    "Register through the Anganwadi worker / ASHA or on pmmvy.wcd.gov.in.",
+    "Register the pregnancy early to get the first instalment."
+   ],
+   "official_link": "https://pmmvy.wcd.gov.in/",
+   "rules": {
+    "flags_all": [
+     "pregnant"
+    ],
+    "genders": [
+     "female"
+    ],
+    "flags_none": [
+     "govt_employee"
+    ],
+    "any_of": [
+     {
+      "income_max": 800000
+     },
+     {
+      "social_any": [
+       "sc",
+       "st"
+      ]
+     },
+     {
+      "flags_all": [
+       "ration_card"
+      ]
+     },
+     {
+      "flags_all": [
+       "disability"
+      ]
+     }
+    ]
+   },
+   "tags": [
+    "maternity",
+    "matru",
+    "pregnant",
+    "mother",
+    "मातृ",
+    "गर्भवती",
+    "ماں",
+    "حاملہ",
+    "5000"
+   ],
+   "helpline": "",
+   "apply_link": "https://pmmvy.wcd.gov.in/",
+   "note": "",
+   "mode": "online"
+  },
+  {
+   "slug": "nikshay-poshan",
+   "category": "health",
+   "kind": "cash",
+   "checked": "2026-12-16",
+   "name": {
+    "en": "Ni-kshay Poshan Yojana (TB nutrition support)",
+    "hi": "नि-क्षय पोषण योजना (टीबी पोषण सहायता)",
+    "ur": "نی کشے پوشن یوجنا (ٹی بی غذائی مدد)"
+   },
+   "short": {
+    "en": "₹1,000 a month for food during TB treatment, paid to the patient's bank account.",
+    "hi": "टीबी इलाज के दौरान पोषण के लिए हर महीने ₹1,000 सीधे बैंक में।",
+    "ur": "ٹی بی کے علاج کے دوران غذا کے لیے ہر مہینے ₹1,000 براہ راست بینک میں۔"
+   },
+   "ministry": "Ministry of Health & Family Welfare",
+   "benefit": "₹1,000 a month by DBT for the whole duration of treatment (raised from ₹500 in November 2024).",
+   "who": "Every TB patient notified on the Ni-kshay portal (government or private treatment).",
+   "not_for": [],
+   "documents": [
+    "aadhaar",
+    "bank",
+    "nikshay_id"
+   ],
+   "steps": [
+    "Your treating doctor or health centre registers you on Ni-kshay.",
+    "Give your bank details to the health worker; no separate application is needed."
+   ],
+   "official_link": "https://nikshay.in/",
+   "helpline": "1800-11-6666",
+   "mode": "offline",
+   "rules": {
+    "flags_all": [
+     "tb_treatment"
+    ]
+   },
+   "tags": [
+    "tb",
+    "tuberculosis",
+    "टीबी",
+    "ٹی بی",
+    "nikshay",
+    "1000"
+   ],
+   "legacy_ids": [],
+   "apply_link": "https://nikshay.in/",
+   "note": ""
+  },
+  {
+   "slug": "dialysis",
+   "category": "health",
+   "kind": "service",
+   "checked": "2026-06-30",
+   "name": {
+    "en": "PM National Dialysis Programme",
+    "hi": "प्रधानमंत्री राष्ट्रीय डायलिसिस कार्यक्रम",
+    "ur": "پردھان منتری قومی ڈائلیسس پروگرام"
+   },
+   "short": {
+    "en": "Free dialysis for poor kidney patients at district hospitals.",
+    "hi": "ज़िला अस्पतालों में गरीब किडनी रोगियों का मुफ्त डायलिसिस।",
+    "ur": "ضلعی اسپتالوں میں غریب گردے کے مریضوں کا مفت ڈائلیسس۔"
+   },
+   "ministry": "Ministry of Health & Family Welfare (National Health Mission)",
+   "benefit": "Free haemodialysis (and peritoneal dialysis in many states) for BPL patients at district hospitals.",
+   "who": "Kidney patients, free for BPL families.",
+   "not_for": [],
+   "documents": [
+    "aadhaar",
+    "ration"
+   ],
+   "steps": [
+    "Ask at the district hospital's dialysis unit with your BPL / ration card."
+   ],
+   "official_link": "https://nhm.gov.in/",
+   "mode": "offline",
+   "rules": {
+    "any_of": [
+     {
+      "flags_all": [
+       "ration_card"
+      ]
+     },
+     {
+      "income_max": 100000
+     }
+    ]
+   },
+   "tags": [
+    "kidney",
+    "dialysis",
+    "किडनी",
+    "گردہ"
+   ],
+   "legacy_ids": [],
+   "helpline": "",
+   "apply_link": "https://nhm.gov.in/",
+   "note": ""
+  },
+  {
+   "slug": "esanjeevani",
+   "category": "health",
+   "kind": "service",
+   "checked": "2026-06-30",
+   "name": {
+    "en": "eSanjeevani (Free online doctor)",
+    "hi": "ई-संजीवनी (मुफ्त ऑनलाइन डॉक्टर)",
+    "ur": "ای سنجیونی (مفت آن لائن ڈاکٹر)"
+   },
+   "short": {
+    "en": "Talk to a government doctor on video for free, from your phone.",
+    "hi": "फोन से वीडियो पर सरकारी डॉक्टर से मुफ्त सलाह।",
+    "ur": "فون سے ویڈیو پر سرکاری ڈاکٹر سے مفت مشورہ۔"
+   },
+   "ministry": "Ministry of Health & Family Welfare",
+   "benefit": "Free video consultations and e-prescriptions; also at Ayushman Arogya Mandirs.",
+   "who": "Everyone.",
+   "not_for": [],
+   "documents": [
+    "mobile"
+   ],
+   "steps": [
+    "Open esanjeevani.mohfw.gov.in or the eSanjeevani app and register with your mobile number."
+   ],
+   "official_link": "https://esanjeevani.mohfw.gov.in/",
+   "tags": [
+    "telemedicine",
+    "online doctor",
+    "डॉक्टर",
+    "ڈاکٹر"
+   ],
+   "rules": {},
+   "legacy_ids": [],
+   "helpline": "",
+   "apply_link": "https://esanjeevani.mohfw.gov.in/",
+   "note": "",
+   "mode": "online"
+  },
+  {
+   "slug": "abha",
+   "category": "health",
+   "kind": "service",
+   "checked": "2026-06-30",
+   "name": {
+    "en": "ABHA - Ayushman Bharat Health Account",
+    "hi": "आभा - आयुष्मान भारत हेल्थ अकाउंट",
+    "ur": "آبھا - آیوشمان بھارت ہیلتھ اکاؤنٹ"
+   },
+   "short": {
+    "en": "A free 14-digit health ID to keep your medical records in one place.",
+    "hi": "मेडिकल रिकॉर्ड एक जगह रखने के लिए मुफ्त 14 अंकों की हेल्थ आईडी।",
+    "ur": "طبی ریکارڈ ایک جگہ رکھنے کے لیے مفت 14 ہندسوں کی ہیلتھ آئی ڈی۔"
+   },
+   "ministry": "National Health Authority",
+   "benefit": "Link and share prescriptions, reports and records digitally with your consent; skip queues with scan-and-share.",
+   "who": "Everyone.",
+   "not_for": [],
+   "documents": [
+    "aadhaar",
+    "mobile"
+   ],
+   "steps": [
+    "Create it on abha.abdm.gov.in or an ABHA app with Aadhaar or a driving licence."
+   ],
+   "official_link": "https://abha.abdm.gov.in/",
+   "tags": [
+    "health id",
+    "records",
+    "abha",
+    "हेल्थ आईडी"
+   ],
+   "rules": {},
+   "legacy_ids": [],
+   "helpline": "",
+   "apply_link": "https://abha.abdm.gov.in/",
+   "note": "",
+   "mode": "online"
+  },
+  {
+   "slug": "tele-manas",
+   "category": "health",
+   "kind": "service",
+   "checked": "2026-06-30",
+   "name": {
+    "en": "Tele-MANAS (Free mental health helpline)",
+    "hi": "टेली-मानस (मुफ्त मानसिक स्वास्थ्य हेल्पलाइन)",
+    "ur": "ٹیلی مانس (مفت ذہنی صحت ہیلپ لائن)"
+   },
+   "short": {
+    "en": "Free, confidential counselling 24x7 in many languages on 14416.",
+    "hi": "14416 पर कई भाषाओं में 24x7 मुफ्त और गोपनीय परामर्श।",
+    "ur": "14416 پر کئی زبانوں میں 24x7 مفت اور رازدارانہ مشاورت۔"
+   },
+   "ministry": "Ministry of Health & Family Welfare",
+   "benefit": "Trained counsellors and specialists, 24 hours a day, free of cost.",
+   "who": "Everyone.",
+   "not_for": [],
+   "documents": [],
+   "steps": [
+    "Call 14416 or 1-800-891-4416 from any phone."
+   ],
+   "official_link": "https://telemanas.mohfw.gov.in/",
+   "helpline": "14416 / 1-800-891-4416",
+   "mode": "offline",
+   "tags": [
+    "mental health",
+    "counselling",
+    "stress",
+    "14416"
+   ],
+   "rules": {},
+   "legacy_ids": [],
+   "apply_link": "https://telemanas.mohfw.gov.in/",
+   "note": ""
+  },
+  {
+   "slug": "uip-uwin",
+   "category": "health",
+   "kind": "service",
+   "checked": "2026-06-30",
+   "name": {
+    "en": "Free vaccination (UIP / U-WIN)",
+    "hi": "मुफ्त टीकाकरण (यूआईपी / यू-विन)",
+    "ur": "مفت ٹیکہ کاری (یو آئی پی / یو وِن)"
+   },
+   "short": {
+    "en": "All routine vaccines free for children and pregnant women; book and track on U-WIN.",
+    "hi": "बच्चों और गर्भवती महिलाओं के सभी नियमित टीके मुफ्त; यू-विन पर बुक और ट्रैक करें।",
+    "ur": "بچوں اور حاملہ خواتین کے تمام معمول کے ٹیکے مفت؛ یو وِن پر بک اور ٹریک کریں۔"
+   },
+   "ministry": "Ministry of Health & Family Welfare",
+   "benefit": "Free vaccines against 12 diseases under the Universal Immunisation Programme, with digital certificates.",
+   "who": "Children up to 16 and pregnant women.",
+   "not_for": [],
+   "documents": [
+    "mcp_card",
+    "mobile"
+   ],
+   "steps": [
+    "Visit the nearest health centre or Anganwadi on vaccination day, or register on uwin.mohfw.gov.in."
+   ],
+   "official_link": "https://uwin.mohfw.gov.in/",
+   "rules": {
+    "any_of": [
+     {
+      "flags_all": [
+       "pregnant"
+      ]
+     },
+     {
+      "flags_all": [
+       "child_under_6"
+      ]
+     }
+    ]
+   },
+   "tags": [
+    "vaccine",
+    "tika",
+    "टीका",
+    "ٹیکہ",
+    "immunisation"
+   ],
+   "legacy_ids": [],
+   "helpline": "",
+   "apply_link": "https://uwin.mohfw.gov.in/",
+   "note": "",
+   "mode": "online"
+  },
+  {
+   "slug": "pmay-urban",
+   "category": "housing",
+   "legacy_ids": [
+    6
+   ],
+   "kind": "subsidy",
+   "checked": "2026-12-16",
+   "name": {
+    "en": "PM Awas Yojana - Urban 2.0",
+    "hi": "प्रधानमंत्री आवास योजना - शहरी 2.0",
+    "ur": "پردھان منتری آواس یوجنا - شہری 2.0"
+   },
+   "short": {
+    "en": "Help to build, buy or rent a pucca home in cities for EWS, LIG and MIG families.",
+    "hi": "शहरों में EWS, LIG और MIG परिवारों को पक्का घर बनाने, खरीदने या किराये पर लेने में मदद।",
+    "ur": "شہروں میں EWS، LIG اور MIG خاندانوں کو پکا گھر بنانے، خریدنے یا کرائے پر لینے میں مدد۔"
+   },
+   "ministry": "Ministry of Housing & Urban Affairs",
+   "benefit": "Up to ₹2.5 lakh per house under Beneficiary-Led Construction or Affordable Housing in Partnership; interest subsidy of up to ₹1.80 lakh on home loans up to ₹25 lakh (house value up to ₹35 lakh); also rental housing for migrants. Runs for five years from 1 September 2024.",
+   "who": "Urban families with annual income up to ₹3 lakh (EWS), ₹3-6 lakh (LIG) or ₹6-9 lakh (MIG) who do not own a pucca house anywhere in India.",
+   "not_for": [
+    "Families that got a house under any government housing scheme in the last 20 years"
+   ],
+   "documents": [
+    "aadhaar",
+    "income",
+    "bank",
+    "house_proof",
+    "caste"
+   ],
+   "steps": [
+    "Apply on pmaymis.gov.in (PMAY-U 2.0) or at your urban local body / CSC.",
+    "Choose the vertical: build on own land, buy in a partnership project, rent, or interest subsidy.",
+    "The city verifies your details before approval."
+   ],
+   "official_link": "https://pmay-urban.gov.in/",
+   "apply_link": "https://pmaymis.gov.in/PMAYMIS2_2024/",
+   "rules": {
+    "area": [
+     "urban"
+    ],
+    "income_max": 900000,
+    "flags_all": [
+     "no_pucca_house"
+    ]
+   },
+   "tags": [
+    "house",
+    "home",
+    "awas",
+    "ghar",
+    "घर",
+    "گھر",
+    "housing",
+    "home loan"
+   ],
+   "helpline": "",
+   "note": "",
+   "mode": "online"
+  },
+  {
+   "slug": "pmay-gramin",
+   "list_based": true,
+   "category": "housing",
+   "legacy_ids": [
+    16
+   ],
+   "kind": "subsidy",
+   "checked": "2026-06-30",
+   "name": {
+    "en": "PM Awas Yojana - Gramin",
+    "hi": "प्रधानमंत्री आवास योजना - ग्रामीण",
+    "ur": "پردھان منتری آواس یوجنا - دیہی"
+   },
+   "short": {
+    "en": "Money to build a pucca house in villages for homeless families or those in kutcha houses.",
+    "hi": "गांवों में बेघर या कच्चे घर वाले परिवारों को पक्का घर बनाने के लिए राशि।",
+    "ur": "دیہات میں بے گھر یا کچے گھر والے خاندانوں کو پکا گھر بنانے کے لیے رقم۔"
+   },
+   "ministry": "Ministry of Rural Development",
+   "benefit": "₹1.20 lakh in plain areas and ₹1.30 lakh in hilly / difficult areas, plus wage days under the rural employment scheme and ₹12,000 for a toilet under Swachh Bharat. Extended to March 2029.",
+   "who": "Rural houseless families or those in kutcha / dilapidated houses, chosen from SECC 2011 data and the Awaas+ survey, approved by the gram sabha.",
+   "not_for": [
+    "Families with a pucca house",
+    "Families paying income tax or with a government employee"
+   ],
+   "documents": [
+    "aadhaar",
+    "bank",
+    "job_card",
+    "house_proof"
+   ],
+   "steps": [
+    "Ask your gram panchayat or block office whether you are in the Awaas+ list.",
+    "Self-survey on the Awaas Plus app if you were left out.",
+    "Money is released in instalments as construction progresses (geo-tagged photos)."
+   ],
+   "official_link": "https://pmayg.nic.in/",
+   "mode": "offline",
+   "rules": {
+    "area": [
+     "rural"
+    ],
+    "flags_all": [
+     "no_pucca_house"
+    ],
+    "flags_none": [
+     "income_tax_payer",
+     "govt_employee"
+    ]
+   },
+   "tags": [
+    "house",
+    "awas",
+    "gramin",
+    "ghar",
+    "घर",
+    "گھر",
+    "village"
+   ],
+   "helpline": "",
+   "apply_link": "https://pmayg.nic.in/",
+   "note": ""
+  },
+  {
+   "slug": "ujjwala",
+   "category": "housing",
+   "kind": "subsidy",
+   "checked": "2026-12-16",
+   "name": {
+    "en": "PM Ujjwala Yojana (LPG connection)",
+    "hi": "प्रधानमंत्री उज्ज्वला योजना (एलपीजी कनेक्शन)",
+    "ur": "پردھان منتری اجولا یوجنا (ایل پی جی کنکشن)"
+   },
+   "short": {
+    "en": "Deposit-free LPG connection, free first refill and stove, and ₹300 off on some refills each year.",
+    "hi": "बिना जमा राशि एलपीजी कनेक्शन, मुफ्त पहला सिलेंडर और चूल्हा, और कुछ रिफिल पर ₹300 छूट।",
+    "ur": "بغیر جمع رقم ایل پی جی کنکشن، مفت پہلا سلنڈر اور چولہا، اور کچھ ریفل پر ₹300 کی چھوٹ۔"
+   },
+   "ministry": "Ministry of Petroleum & Natural Gas",
+   "benefit": "Free connection, first refill and stove. Targeted subsidy of ₹300 per 14.2 kg cylinder: in 2025-26 it covered 9 refills a year; in June 2026 the government cut this to 4 subsidised refills a year.",
+   "who": "Adult women of poor households without an LPG connection in the family (SC/ST, PMAY-G, AAY, forest dwellers, tea garden tribes, islands, or any poor household with a 14-point self-declaration).",
+   "not_for": [
+    "Households that already have an LPG connection"
+   ],
+   "documents": [
+    "aadhaar",
+    "ration",
+    "bank",
+    "photo",
+    "address"
+   ],
+   "note": "The number of subsidised refills has changed twice since 2025; check with your LPG distributor.",
+   "steps": [
+    "Apply at any LPG distributor or on pmuy.gov.in.",
+    "Submit KYC with the ration card that shows family members.",
+    "Subsidy reaches the bank account linked to your LPG ID."
+   ],
+   "official_link": "https://pmuy.gov.in/",
+   "helpline": "1906 (LPG emergency)",
+   "rules": {
+    "genders": [
+     "female"
+    ],
+    "age_min": 18,
+    "flags_all": [
+     "no_lpg"
+    ],
+    "any_of": [
+     {
+      "flags_all": [
+       "ration_card"
+      ]
+     },
+     {
+      "social_any": [
+       "sc",
+       "st"
+      ]
+     },
+     {
+      "income_max": 200000
+     }
+    ]
+   },
+   "tags": [
+    "gas",
+    "lpg",
+    "cylinder",
+    "सिलेंडर",
+    "گیس",
+    "ujjwala",
+    "300"
+   ],
+   "legacy_ids": [],
+   "apply_link": "https://pmuy.gov.in/",
+   "mode": "online"
+  },
+  {
+   "slug": "sbm-toilet",
+   "list_based": true,
+   "category": "housing",
+   "kind": "cash",
+   "checked": "2026-06-30",
+   "name": {
+    "en": "Swachh Bharat Mission (Toilet incentive)",
+    "hi": "स्वच्छ भारत मिशन (शौचालय प्रोत्साहन)",
+    "ur": "سوچھ بھارت مشن (بیت الخلاء امداد)"
+   },
+   "short": {
+    "en": "₹12,000 to build a household toilet for eligible rural families.",
+    "hi": "पात्र ग्रामीण परिवारों को घर में शौचालय बनाने के लिए ₹12,000।",
+    "ur": "اہل دیہی خاندانوں کو گھر میں بیت الخلاء بنانے کے لیے ₹12,000۔"
+   },
+   "ministry": "Ministry of Jal Shakti",
+   "benefit": "Incentive of ₹12,000 for an individual household latrine.",
+   "who": "Rural BPL households and identified APL households (SC/ST, small and marginal farmers, landless labourers, people with disability, women-headed households) without a toilet.",
+   "not_for": [],
+   "documents": [
+    "aadhaar",
+    "bank",
+    "ration",
+    "photo"
+   ],
+   "steps": [
+    "Apply online on the SBM (G) portal or through your gram panchayat."
+   ],
+   "official_link": "https://sbm.gov.in/",
+   "mode": "offline",
+   "rules": {
+    "area": [
+     "rural"
+    ],
+    "any_of": [
+     {
+      "flags_all": [
+       "ration_card"
+      ]
+     },
+     {
+      "social_any": [
+       "sc",
+       "st"
+      ]
+     },
+     {
+      "flags_all": [
+       "disability"
+      ]
+     },
+     {
+      "roles_any": [
+       "farmer"
+      ]
+     }
+    ]
+   },
+   "tags": [
+    "toilet",
+    "shauchalay",
+    "शौचालय",
+    "swachh",
+    "12000"
+   ],
+   "legacy_ids": [],
+   "helpline": "",
+   "apply_link": "https://sbm.gov.in/",
+   "note": ""
+  },
+  {
+   "slug": "surya-ghar",
+   "category": "housing",
+   "kind": "subsidy",
+   "checked": "2026-12-16",
+   "name": {
+    "en": "PM Surya Ghar Muft Bijli Yojana (Rooftop solar)",
+    "hi": "पीएम सूर्य घर मुफ्त बिजली योजना (छत पर सोलर)",
+    "ur": "پی ایم سوریہ گھر مفت بجلی یوجنا (چھت پر سولر)"
+   },
+   "short": {
+    "en": "Up to ₹78,000 subsidy for rooftop solar, so homes can get up to 300 units of free power a month.",
+    "hi": "छत पर सोलर के लिए ₹78,000 तक सब्सिडी, ताकि घर को हर महीने 300 यूनिट तक मुफ्त बिजली मिले।",
+    "ur": "چھت پر سولر کے لیے ₹78,000 تک سبسڈی، تاکہ گھر کو ہر مہینے 300 یونٹ تک مفت بجلی ملے۔"
+   },
+   "ministry": "Ministry of New and Renewable Energy",
+   "benefit": "₹30,000 per kW for the first 2 kW and ₹18,000 for the third kW: ₹30,000 (1 kW), ₹60,000 (2 kW), ₹78,000 (3 kW or more). Collateral-free bank loans are available.",
+   "who": "Households with their own roof and a valid electricity connection that have not used another solar subsidy.",
+   "not_for": [],
+   "documents": [
+    "aadhaar",
+    "electricity_bill",
+    "bank",
+    "house_proof"
+   ],
+   "steps": [
+    "Register on pmsuryaghar.gov.in with your electricity consumer number.",
+    "Get feasibility approval from your DISCOM, then pick a registered vendor.",
+    "After net-meter installation and inspection, submit bank details for the subsidy."
+   ],
+   "official_link": "https://pmsuryaghar.gov.in/",
+   "helpline": "15555",
+   "tags": [
+    "solar",
+    "rooftop",
+    "bijli",
+    "बिजली",
+    "بجلی",
+    "electricity",
+    "78000",
+    "free electricity"
+   ],
+   "rules": {},
+   "legacy_ids": [],
+   "apply_link": "https://pmsuryaghar.gov.in/",
+   "note": "",
+   "mode": "online"
+  },
+  {
+   "slug": "free-ration",
+   "category": "housing",
+   "legacy_ids": [
+    14,
+    15
+   ],
+   "kind": "kind",
+   "checked": "2026-06-30",
+   "name": {
+    "en": "Free ration - PMGKAY / NFSA",
+    "hi": "मुफ्त राशन - पीएमजीकेएवाई / एनएफएसए",
+    "ur": "مفت راشن - پی ایم جی کے اے وائی / این ایف ایس اے"
+   },
+   "short": {
+    "en": "Free food grains every month for ration card families, until December 2028.",
+    "hi": "राशन कार्ड परिवारों को दिसंबर 2028 तक हर महीने मुफ्त अनाज।",
+    "ur": "راشن کارڈ خاندانوں کو دسمبر 2028 تک ہر مہینے مفت اناج۔"
+   },
+   "ministry": "Department of Food & Public Distribution",
+   "benefit": "5 kg free food grains per person a month for priority households and 35 kg per family for Antyodaya (AAY) families, under PM Garib Kalyan Anna Yojana.",
+   "who": "Families with an NFSA ration card (Priority Household or Antyodaya), issued by the state.",
+   "not_for": [],
+   "documents": [
+    "aadhaar",
+    "ration"
+   ],
+   "steps": [
+    "Apply for an NFSA ration card at the state food department portal or office.",
+    "Collect grains at any fair price shop with Aadhaar authentication (One Nation One Ration Card)."
+   ],
+   "official_link": "https://nfsa.gov.in/",
+   "helpline": "1967 / 1800-180-2087",
+   "mode": "offline",
+   "rules": {
+    "any_of": [
+     {
+      "flags_all": [
+       "ration_card"
+      ]
+     },
+     {
+      "income_max": 100000
+     }
+    ]
+   },
+   "tags": [
+    "ration",
+    "anaj",
+    "राशन",
+    "راشن",
+    "wheat",
+    "rice",
+    "garib kalyan",
+    "food"
+   ],
+   "apply_link": "https://nfsa.gov.in/",
+   "note": ""
+  },
+  {
+   "slug": "onorc",
+   "category": "housing",
+   "kind": "service",
+   "checked": "2026-06-30",
+   "name": {
+    "en": "One Nation One Ration Card",
+    "hi": "एक देश एक राशन कार्ड",
+    "ur": "ایک ملک ایک راشن کارڈ"
+   },
+   "short": {
+    "en": "Take your ration from any fair price shop in India, useful for migrant workers.",
+    "hi": "देश की किसी भी राशन दुकान से अपना राशन लें, प्रवासी मज़दूरों के लिए उपयोगी।",
+    "ur": "ملک کی کسی بھی راشن دکان سے اپنا راشن لیں، مہاجر مزدوروں کے لیے مفید۔"
+   },
+   "ministry": "Department of Food & Public Distribution",
+   "benefit": "Portability of NFSA ration across states with Aadhaar authentication; family members at home can still take their share.",
+   "who": "All NFSA ration card holders.",
+   "not_for": [],
+   "documents": [
+    "aadhaar",
+    "ration"
+   ],
+   "steps": [
+    "Make sure every member's Aadhaar is seeded in the ration card.",
+    "Use the Mera Ration app to find shops and check entitlement."
+   ],
+   "official_link": "https://impds.nic.in/",
+   "helpline": "14445",
+   "rules": {
+    "flags_all": [
+     "ration_card"
+    ]
+   },
+   "tags": [
+    "migrant",
+    "ration",
+    "portability",
+    "mera ration"
+   ],
+   "legacy_ids": [],
+   "apply_link": "https://impds.nic.in/",
+   "note": "",
+   "mode": "online"
+  },
+  {
+   "slug": "pmjdy",
+   "category": "security",
+   "kind": "service",
+   "checked": "2026-06-30",
+   "name": {
+    "en": "PM Jan Dhan Yojana (Bank account)",
+    "hi": "प्रधानमंत्री जन धन योजना (बैंक खाता)",
+    "ur": "پردھان منتری جن دھن یوجنا (بینک کھاتہ)"
+   },
+   "short": {
+    "en": "Zero-balance bank account with RuPay card, accident cover and overdraft.",
+    "hi": "रुपे कार्ड, दुर्घटना बीमा और ओवरड्राफ्ट के साथ ज़ीरो बैलेंस बैंक खाता।",
+    "ur": "روپے کارڈ، حادثاتی بیمہ اور اوور ڈرافٹ کے ساتھ زیرو بیلنس بینک کھاتہ۔"
+   },
+   "ministry": "Department of Financial Services",
+   "benefit": "No minimum balance, free RuPay debit card with ₹2 lakh accident insurance (accounts opened after 28 Aug 2018), overdraft up to ₹10,000 for eligible account holders, and DBT of benefits.",
+   "who": "Any Indian aged 10 or above without a bank account.",
+   "not_for": [],
+   "documents": [
+    "aadhaar",
+    "photo"
+   ],
+   "steps": [
+    "Visit any bank branch or Bank Mitra with Aadhaar.",
+    "Fill the simple account opening form."
+   ],
+   "official_link": "https://pmjdy.gov.in/",
+   "mode": "offline",
+   "rules": {
+    "age_min": 10
+   },
+   "tags": [
+    "bank account",
+    "jan dhan",
+    "zero balance",
+    "खाता",
+    "کھاتہ",
+    "rupay"
+   ],
+   "legacy_ids": [],
+   "helpline": "",
+   "apply_link": "https://pmjdy.gov.in/",
+   "note": ""
+  },
+  {
+   "slug": "pmjjby",
+   "category": "security",
+   "kind": "insurance",
+   "checked": "2026-06-30",
+   "name": {
+    "en": "PM Jeevan Jyoti Bima Yojana",
+    "hi": "प्रधानमंत्री जीवन ज्योति बीमा योजना",
+    "ur": "پردھان منتری جیون جیوتی بیمہ یوجنا"
+   },
+   "short": {
+    "en": "₹2 lakh life insurance for ₹436 a year.",
+    "hi": "₹436 सालाना में ₹2 लाख का जीवन बीमा।",
+    "ur": "₹436 سالانہ میں ₹2 لاکھ کا زندگی بیمہ۔"
+   },
+   "ministry": "Department of Financial Services",
+   "benefit": "₹2 lakh paid to the nominee on death from any cause, for a premium of ₹436 a year, auto-debited.",
+   "who": "Bank or post office account holders aged 18 to 50 (cover continues to 55).",
+   "not_for": [],
+   "documents": [
+    "aadhaar",
+    "bank"
+   ],
+   "steps": [
+    "Enrol through your bank branch, net banking or jansuraksha.gov.in.",
+    "Keep enough balance for the yearly auto-debit (May-June)."
+   ],
+   "official_link": "https://jansuraksha.gov.in/",
+   "rules": {
+    "age_min": 18,
+    "age_max": 50
+   },
+   "tags": [
+    "life insurance",
+    "jeevan jyoti",
+    "बीमा",
+    "بیمہ",
+    "436"
+   ],
+   "legacy_ids": [],
+   "helpline": "",
+   "apply_link": "https://jansuraksha.gov.in/",
+   "note": "",
+   "mode": "online"
+  },
+  {
+   "slug": "pmsby",
+   "category": "security",
+   "kind": "insurance",
+   "checked": "2026-06-30",
+   "name": {
+    "en": "PM Suraksha Bima Yojana",
+    "hi": "प्रधानमंत्री सुरक्षा बीमा योजना",
+    "ur": "پردھان منتری سرکشا بیمہ یوجنا"
+   },
+   "short": {
+    "en": "₹2 lakh accident insurance for just ₹20 a year.",
+    "hi": "सिर्फ ₹20 सालाना में ₹2 लाख का दुर्घटना बीमा।",
+    "ur": "صرف ₹20 سالانہ میں ₹2 لاکھ کا حادثاتی بیمہ۔"
+   },
+   "ministry": "Department of Financial Services",
+   "benefit": "₹2 lakh for accidental death or full disability and ₹1 lakh for partial disability, premium ₹20 a year.",
+   "who": "Bank or post office account holders aged 18 to 70.",
+   "not_for": [],
+   "documents": [
+    "aadhaar",
+    "bank"
+   ],
+   "steps": [
+    "Enrol through your bank, net banking or jansuraksha.gov.in."
+   ],
+   "official_link": "https://jansuraksha.gov.in/",
+   "rules": {
+    "age_min": 18,
+    "age_max": 70
+   },
+   "tags": [
+    "accident insurance",
+    "suraksha",
+    "20",
+    "बीमा",
+    "بیمہ"
+   ],
+   "legacy_ids": [],
+   "helpline": "",
+   "apply_link": "https://jansuraksha.gov.in/",
+   "note": "",
+   "mode": "online"
+  },
+  {
+   "slug": "apy",
+   "category": "security",
+   "legacy_ids": [
+    17
+   ],
+   "kind": "pension",
+   "checked": "2026-06-30",
+   "name": {
+    "en": "Atal Pension Yojana",
+    "hi": "अटल पेंशन योजना",
+    "ur": "اٹل پنشن یوجنا"
+   },
+   "short": {
+    "en": "Guaranteed pension of ₹1,000 to ₹5,000 a month after 60 for people who join between 18 and 40.",
+    "hi": "18-40 वर्ष में जुड़ने वालों को 60 के बाद ₹1,000 से ₹5,000 मासिक गारंटीड पेंशन।",
+    "ur": "18-40 سال میں شامل ہونے والوں کو 60 کے بعد ₹1,000 سے ₹5,000 ماہانہ یقینی پنشن۔"
+   },
+   "ministry": "PFRDA / Department of Financial Services",
+   "benefit": "Fixed pension of ₹1,000, 2,000, 3,000, 4,000 or 5,000 a month from 60; the same pension then goes to the spouse, and the corpus to the nominee.",
+   "who": "Indian citizens aged 18 to 40 with a bank account.",
+   "not_for": [
+    "Income tax payers (since 1 October 2022)"
+   ],
+   "documents": [
+    "aadhaar",
+    "bank",
+    "mobile"
+   ],
+   "steps": [
+    "Fill the APY form at your bank or post office, or join via net banking.",
+    "Pick a pension amount; the monthly contribution is auto-debited."
+   ],
+   "official_link": "https://www.npscra.nsdl.co.in/scheme-details.php",
+   "rules": {
+    "age_min": 18,
+    "age_max": 40,
+    "flags_none": [
+     "income_tax_payer"
+    ]
+   },
+   "tags": [
+    "pension",
+    "atal",
+    "पेंशन",
+    "پنشن",
+    "retirement",
+    "old age"
+   ],
+   "helpline": "",
+   "apply_link": "https://www.npscra.nsdl.co.in/scheme-details.php",
+   "note": "",
+   "mode": "online"
+  },
+  {
+   "slug": "pm-sym",
+   "category": "security",
+   "kind": "pension",
+   "checked": "2026-06-30",
+   "name": {
+    "en": "PM Shram Yogi Maandhan (Worker pension)",
+    "hi": "प्रधानमंत्री श्रम योगी मानधन (श्रमिक पेंशन)",
+    "ur": "پردھان منتری شرم یوگی مان دھن (مزدور پنشن)"
+   },
+   "short": {
+    "en": "₹3,000 a month pension at 60 for unorganised workers earning up to ₹15,000 a month.",
+    "hi": "₹15,000 तक मासिक कमाने वाले असंगठित श्रमिकों को 60 के बाद ₹3,000 मासिक पेंशन।",
+    "ur": "₹15,000 تک ماہانہ کمانے والے غیر منظم مزدوروں کو 60 کے بعد ₹3,000 ماہانہ پنشن۔"
+   },
+   "ministry": "Ministry of Labour & Employment",
+   "benefit": "Assured ₹3,000 a month after 60. You pay ₹55 to ₹200 a month and the government matches it.",
+   "who": "Unorganised workers (domestic workers, street vendors, rickshaw pullers, construction and agricultural workers and others) aged 18 to 40 with monthly income up to ₹15,000.",
+   "not_for": [
+    "EPFO, ESIC or NPS members",
+    "Income tax payers"
+   ],
+   "documents": [
+    "aadhaar",
+    "bank",
+    "mobile"
+   ],
+   "steps": [
+    "Enrol at a CSC or on maandhan.in with Aadhaar and a savings account."
+   ],
+   "official_link": "https://maandhan.in/",
+   "helpline": "14434",
+   "rules": {
+    "roles_any": [
+     "unorganised_worker",
+     "street_vendor",
+     "artisan"
+    ],
+    "age_min": 18,
+    "age_max": 40,
+    "income_max": 180000,
+    "flags_none": [
+     "income_tax_payer"
+    ]
+   },
+   "tags": [
+    "pension",
+    "labour",
+    "shram",
+    "मज़दूर",
+    "مزدور",
+    "3000",
+    "worker"
+   ],
+   "legacy_ids": [],
+   "apply_link": "https://maandhan.in/",
+   "note": "",
+   "mode": "online"
+  },
+  {
+   "slug": "e-shram",
+   "category": "security",
+   "kind": "service",
+   "checked": "2026-06-30",
+   "name": {
+    "en": "e-Shram card (Unorganised workers)",
+    "hi": "ई-श्रम कार्ड (असंगठित श्रमिक)",
+    "ur": "ای شرم کارڈ (غیر منظم مزدور)"
+   },
+   "short": {
+    "en": "Free national ID for unorganised workers, a single door to many welfare schemes.",
+    "hi": "असंगठित श्रमिकों के लिए मुफ्त राष्ट्रीय पहचान, कई कल्याण योजनाओं का एक दरवाज़ा।",
+    "ur": "غیر منظم مزدوروں کے لیے مفت قومی شناخت، کئی فلاحی اسکیموں کا ایک دروازہ۔"
+   },
+   "ministry": "Ministry of Labour & Employment",
+   "benefit": "A Universal Account Number (UAN) card; the e-Shram portal links you to schemes such as PM-SYM, PMSBY and others, and helps in emergencies.",
+   "who": "Unorganised workers aged 16 to 59 who are not members of EPFO or ESIC.",
+   "not_for": [
+    "Income tax payers",
+    "EPFO / ESIC members"
+   ],
+   "documents": [
+    "aadhaar",
+    "bank",
+    "mobile"
+   ],
+   "steps": [
+    "Self-register on eshram.gov.in with Aadhaar-linked mobile OTP, or at a CSC."
+   ],
+   "official_link": "https://eshram.gov.in/",
+   "helpline": "14434",
+   "rules": {
+    "age_min": 16,
+    "age_max": 59,
+    "roles_any": [
+     "unorganised_worker",
+     "street_vendor",
+     "artisan",
+     "farmer",
+     "livestock_fisher"
+    ],
+    "flags_none": [
+     "income_tax_payer"
+    ]
+   },
+   "tags": [
+    "shram",
+    "labour card",
+    "worker",
+    "श्रमिक",
+    "مزدور",
+    "uan"
+   ],
+   "legacy_ids": [],
+   "apply_link": "https://eshram.gov.in/",
+   "note": "",
+   "mode": "online"
+  },
+  {
+   "slug": "ignoaps",
+   "category": "security",
+   "kind": "pension",
+   "checked": "2026-06-30",
+   "name": {
+    "en": "Old age pension (IGNOAPS)",
+    "hi": "वृद्धावस्था पेंशन (आईजीएनओएपीएस)",
+    "ur": "بڑھاپا پنشن (آئی جی این او اے پی ایس)"
+   },
+   "short": {
+    "en": "Monthly pension for BPL people aged 60 or more; states add their own share.",
+    "hi": "60 वर्ष या अधिक के बीपीएल लोगों को मासिक पेंशन; राज्य अपना हिस्सा जोड़ते हैं।",
+    "ur": "60 سال یا زیادہ کے بی پی ایل لوگوں کو ماہانہ پنشن؛ ریاستیں اپنا حصہ جوڑتی ہیں۔"
+   },
+   "ministry": "Ministry of Rural Development (NSAP)",
+   "benefit": "Central share of ₹200 a month (age 60-79) and ₹500 a month (80+); most states add more.",
+   "who": "People aged 60 and above from BPL households.",
+   "not_for": [],
+   "documents": [
+    "aadhaar",
+    "age",
+    "ration",
+    "bank"
+   ],
+   "steps": [
+    "Apply at the block / tehsil social welfare office or the state pension portal."
+   ],
+   "official_link": "https://nsap.nic.in/",
+   "mode": "offline",
+   "rules": {
+    "age_min": 60,
+    "any_of": [
+     {
+      "flags_all": [
+       "ration_card"
+      ]
+     },
+     {
+      "income_max": 100000
+     }
+    ]
+   },
+   "tags": [
+    "old age pension",
+    "vridha",
+    "वृद्धा",
+    "بڑھاپا",
+    "senior"
+   ],
+   "legacy_ids": [],
+   "helpline": "",
+   "apply_link": "https://nsap.nic.in/",
+   "note": ""
+  },
+  {
+   "slug": "ignwps",
+   "category": "security",
+   "kind": "pension",
+   "checked": "2026-06-30",
+   "name": {
+    "en": "Widow pension (IGNWPS)",
+    "hi": "विधवा पेंशन (आईजीएनडब्ल्यूपीएस)",
+    "ur": "بیوہ پنشن (آئی جی این ڈبلیو پی ایس)"
+   },
+   "short": {
+    "en": "Monthly pension for BPL widows aged 40 to 79.",
+    "hi": "40-79 वर्ष की बीपीएल विधवाओं को मासिक पेंशन।",
+    "ur": "40-79 سال کی بی پی ایل بیواؤں کو ماہانہ پنشن۔"
+   },
+   "ministry": "Ministry of Rural Development (NSAP)",
+   "benefit": "Central share of ₹300 a month; states add more.",
+   "who": "BPL widows aged 40 to 79.",
+   "not_for": [],
+   "documents": [
+    "aadhaar",
+    "death_cert",
+    "ration",
+    "bank"
+   ],
+   "steps": [
+    "Apply at the block / tehsil office or the state pension portal."
+   ],
+   "official_link": "https://nsap.nic.in/",
+   "mode": "offline",
+   "rules": {
+    "genders": [
+     "female"
+    ],
+    "age_min": 40,
+    "age_max": 79,
+    "flags_all": [
+     "widow"
+    ],
+    "any_of": [
+     {
+      "flags_all": [
+       "ration_card"
+      ]
+     },
+     {
+      "income_max": 100000
+     }
+    ]
+   },
+   "tags": [
+    "widow",
+    "vidhwa",
+    "विधवा",
+    "بیوہ"
+   ],
+   "legacy_ids": [],
+   "helpline": "",
+   "apply_link": "https://nsap.nic.in/",
+   "note": ""
+  },
+  {
+   "slug": "igndps",
+   "category": "disability",
+   "kind": "pension",
+   "checked": "2026-06-30",
+   "name": {
+    "en": "Disability pension (IGNDPS)",
+    "hi": "दिव्यांग पेंशन (आईजीएनडीपीएस)",
+    "ur": "معذوری پنشن (آئی جی این ڈی پی ایس)"
+   },
+   "short": {
+    "en": "Monthly pension for BPL persons with severe disability aged 18 to 79.",
+    "hi": "18-79 वर्ष के गंभीर दिव्यांग बीपीएल व्यक्तियों को मासिक पेंशन।",
+    "ur": "18-79 سال کے شدید معذور بی پی ایل افراد کو ماہانہ پنشن۔"
+   },
+   "ministry": "Ministry of Rural Development (NSAP)",
+   "benefit": "Central share of ₹300 a month (₹500 at 80+ under the old age pension); states add more.",
+   "who": "BPL persons aged 18 to 79 with severe or multiple disability (80% or more).",
+   "not_for": [],
+   "documents": [
+    "aadhaar",
+    "disability",
+    "ration",
+    "bank"
+   ],
+   "steps": [
+    "Apply at the block / tehsil office or the state pension portal with your disability certificate / UDID."
+   ],
+   "official_link": "https://nsap.nic.in/",
+   "mode": "offline",
+   "rules": {
+    "age_min": 18,
+    "age_max": 79,
+    "flags_all": [
+     "disability"
+    ],
+    "any_of": [
+     {
+      "flags_all": [
+       "ration_card"
+      ]
+     },
+     {
+      "income_max": 100000
+     }
+    ]
+   },
+   "tags": [
+    "disability pension",
+    "divyang",
+    "दिव्यांग",
+    "معذور"
+   ],
+   "legacy_ids": [],
+   "helpline": "",
+   "apply_link": "https://nsap.nic.in/",
+   "note": ""
+  },
+  {
+   "slug": "nfbs",
+   "category": "security",
+   "kind": "cash",
+   "checked": "2026-06-30",
+   "name": {
+    "en": "National Family Benefit Scheme",
+    "hi": "राष्ट्रीय परिवार लाभ योजना",
+    "ur": "قومی خاندانی فائدہ اسکیم"
+   },
+   "short": {
+    "en": "₹20,000 one-time help to a BPL family when its main earner dies (age 18-59).",
+    "hi": "मुख्य कमाने वाले (18-59 वर्ष) की मृत्यु पर बीपीएल परिवार को ₹20,000 एकमुश्त सहायता।",
+    "ur": "خاندان کے بنیادی کمانے والے (18-59 سال) کی موت پر بی پی ایل خاندان کو ₹20,000 یکمشت مدد۔"
+   },
+   "ministry": "Ministry of Rural Development (NSAP)",
+   "benefit": "Lump sum of ₹20,000.",
+   "who": "BPL households whose primary breadwinner aged 18 to 59 has died.",
+   "not_for": [],
+   "documents": [
+    "aadhaar",
+    "death_cert",
+    "ration",
+    "bank"
+   ],
+   "steps": [
+    "Apply at the block / tehsil office soon after the death, with the death certificate."
+   ],
+   "official_link": "https://nsap.nic.in/",
+   "mode": "offline",
+   "rules": {
+    "flags_all": [
+     "breadwinner_died"
+    ],
+    "any_of": [
+     {
+      "flags_all": [
+       "ration_card"
+      ]
+     },
+     {
+      "income_max": 100000
+     }
+    ]
+   },
+   "tags": [
+    "death",
+    "family benefit",
+    "20000"
+   ],
+   "legacy_ids": [],
+   "helpline": "",
+   "apply_link": "https://nsap.nic.in/",
+   "note": ""
+  },
+  {
+   "slug": "ssy",
+   "category": "women",
+   "kind": "savings",
+   "checked": "2026-06-30",
+   "name": {
+    "en": "Sukanya Samriddhi Yojana",
+    "hi": "सुकन्या समृद्धि योजना",
+    "ur": "سکنیا سمردھی یوجنا"
+   },
+   "short": {
+    "en": "High-interest, tax-free savings account for a girl child under 10.",
+    "hi": "10 वर्ष से कम उम्र की बेटी के लिए ऊंचे ब्याज वाला कर-मुक्त बचत खाता।",
+    "ur": "10 سال سے کم عمر کی بیٹی کے لیے زیادہ سود والا ٹیکس فری بچت کھاتہ۔"
+   },
+   "ministry": "Department of Economic Affairs",
+   "benefit": "Government-set interest (revised every quarter), tax-free returns; deposit ₹250 to ₹1.5 lakh a year for 15 years; matures at 21; partial withdrawal for higher education after 18.",
+   "who": "Parents or guardians of a girl child below 10 years (up to two girls per family).",
+   "not_for": [],
+   "documents": [
+    "birth_cert",
+    "aadhaar",
+    "address",
+    "photo"
+   ],
+   "steps": [
+    "Open at a post office or authorised bank with the girl's birth certificate."
+   ],
+   "official_link": "https://www.indiapost.gov.in/",
+   "mode": "offline",
+   "rules": {
+    "flags_all": [
+     "girl_child_under_10"
+    ]
+   },
+   "tags": [
+    "girl",
+    "beti",
+    "बेटी",
+    "بیٹی",
+    "savings",
+    "sukanya"
+   ],
+   "legacy_ids": [],
+   "helpline": "",
+   "apply_link": "https://www.indiapost.gov.in/",
+   "note": ""
+  },
+  {
+   "slug": "vb-g-ram-g",
+   "category": "jobs",
+   "legacy_ids": [
+    11
+   ],
+   "kind": "cash",
+   "checked": "2026-12-16",
+   "name": {
+    "en": "VB-G RAM G (Rural job guarantee, replaced MGNREGA)",
+    "hi": "वीबी-जी राम जी (ग्रामीण रोज़गार गारंटी, मनरेगा की जगह)",
+    "ur": "وی بی جی رام جی (دیہی روزگار گارنٹی، منریگا کی جگہ)"
+   },
+   "short": {
+    "en": "125 days of guaranteed paid work a year for every rural household (from 1 July 2026).",
+    "hi": "हर ग्रामीण परिवार को साल में 125 दिन गारंटीड मज़दूरी वाला काम (1 जुलाई 2026 से)।",
+    "ur": "ہر دیہی خاندان کو سال میں 125 دن یقینی اجرت والا کام (1 جولائی 2026 سے)۔"
+   },
+   "ministry": "Ministry of Rural Development",
+   "benefit": "Statutory guarantee of 125 days of unskilled wage work per household per financial year at notified wage rates, paid to your bank account. Old MGNREGA job cards stay valid until new cards are issued.",
+   "who": "Every rural household whose adult members are willing to do unskilled manual work.",
+   "not_for": [],
+   "documents": [
+    "aadhaar",
+    "job_card",
+    "bank",
+    "photo"
+   ],
+   "note": "The Viksit Bharat - Guarantee for Rozgar and Ajeevika Mission (Gramin) Act, 2025 replaced MGNREGA on 1 July 2026. Ask your gram panchayat for the new rural employment guarantee card.",
+   "steps": [
+    "Apply for a job card (or the new guarantee card) at your gram panchayat with family photos and Aadhaar.",
+    "Ask for work in writing; work must be given within 15 days or an unemployment allowance is due.",
+    "Wages are paid to your bank account."
+   ],
+   "official_link": "https://rural.gov.in/",
+   "mode": "offline",
+   "rules": {
+    "area": [
+     "rural"
+    ],
+    "age_min": 18
+   },
+   "tags": [
+    "mgnrega",
+    "nrega",
+    "narega",
+    "job card",
+    "मनरेगा",
+    "منریگا",
+    "rozgar",
+    "रोज़गार",
+    "125 days",
+    "100 days"
+   ],
+   "helpline": "",
+   "apply_link": "https://rural.gov.in/"
+  },
+  {
+   "slug": "day-nrlm",
+   "category": "jobs",
+   "legacy_ids": [
+    19
+   ],
+   "kind": "loan",
+   "checked": "2026-06-30",
+   "name": {
+    "en": "DAY-NRLM / Lakhpati Didi (Women SHGs)",
+    "hi": "डीएवाई-एनआरएलएम / लखपति दीदी (महिला स्वयं सहायता समूह)",
+    "ur": "ڈی اے وائی-این آر ایل ایم / لکھپتی دیدی (خواتین سیلف ہیلپ گروپ)"
+   },
+   "short": {
+    "en": "Join a women's self-help group for savings, cheap loans, training and livelihood support.",
+    "hi": "बचत, सस्ते ऋण, प्रशिक्षण और आजीविका सहायता के लिए महिला स्वयं सहायता समूह से जुड़ें।",
+    "ur": "بچت، سستے قرض، تربیت اور روزگار مدد کے لیے خواتین کے سیلف ہیلپ گروپ میں شامل ہوں۔"
+   },
+   "ministry": "Ministry of Rural Development",
+   "benefit": "Revolving fund and community investment fund for SHGs, bank loans with interest subvention, skill training and the Lakhpati Didi push to help SHG women earn ₹1 lakh or more a year.",
+   "who": "Women from rural poor households (one woman per family in an SHG).",
+   "not_for": [],
+   "documents": [
+    "aadhaar",
+    "bank",
+    "photo"
+   ],
+   "steps": [
+    "Contact the block mission office or a local SHG / village organisation to join.",
+    "SHGs that save regularly get grading and bank linkage."
+   ],
+   "official_link": "https://aajeevika.gov.in/",
+   "mode": "offline",
+   "rules": {
+    "genders": [
+     "female"
+    ],
+    "area": [
+     "rural"
+    ],
+    "age_min": 18
+   },
+   "tags": [
+    "shg",
+    "self help group",
+    "lakhpati didi",
+    "समूह",
+    "گروپ",
+    "women loan",
+    "aajeevika"
+   ],
+   "helpline": "",
+   "apply_link": "https://aajeevika.gov.in/",
+   "note": ""
+  },
+  {
+   "slug": "namo-drone-didi",
+   "list_based": true,
+   "category": "jobs",
+   "kind": "subsidy",
+   "checked": "2026-06-30",
+   "name": {
+    "en": "Namo Drone Didi",
+    "hi": "नमो ड्रोन दीदी",
+    "ur": "نمو ڈرون دیدی"
+   },
+   "short": {
+    "en": "Agricultural drones for women SHGs to earn by renting out spraying services.",
+    "hi": "महिला समूहों को कृषि ड्रोन, ताकि वे छिड़काव सेवा किराये पर देकर कमा सकें।",
+    "ur": "خواتین گروپوں کو زرعی ڈرون، تاکہ وہ چھڑکاؤ سروس کرائے پر دے کر کما سکیں۔"
+   },
+   "ministry": "Ministry of Agriculture & Farmers Welfare",
+   "benefit": "80% of the drone package cost (up to ₹8 lakh) as central help, a loan for the rest with interest subvention, and pilot training for one SHG member.",
+   "who": "Women self-help groups selected under DAY-NRLM.",
+   "not_for": [],
+   "documents": [
+    "aadhaar",
+    "bank"
+   ],
+   "steps": [
+    "Ask your SHG federation or block mission office; groups are chosen by the state."
+   ],
+   "official_link": "https://agriwelfare.gov.in/",
+   "mode": "offline",
+   "rules": {
+    "genders": [
+     "female"
+    ],
+    "area": [
+     "rural"
+    ]
+   },
+   "tags": [
+    "drone",
+    "didi",
+    "ड्रोन",
+    "ڈرون"
+   ],
+   "legacy_ids": [],
+   "helpline": "",
+   "apply_link": "https://agriwelfare.gov.in/",
+   "note": ""
+  },
+  {
+   "slug": "mudra",
+   "category": "jobs",
+   "kind": "loan",
+   "checked": "2026-06-30",
+   "name": {
+    "en": "PM Mudra Yojana (Business loans)",
+    "hi": "प्रधानमंत्री मुद्रा योजना (व्यवसाय ऋण)",
+    "ur": "پردھان منتری مدرا یوجنا (کاروباری قرض)"
+   },
+   "short": {
+    "en": "Collateral-free loans up to ₹20 lakh for small non-farm businesses.",
+    "hi": "छोटे गैर-कृषि व्यवसायों के लिए ₹20 लाख तक बिना गारंटी ऋण।",
+    "ur": "چھوٹے غیر زرعی کاروبار کے لیے ₹20 لاکھ تک بغیر ضمانت قرض۔"
+   },
+   "ministry": "Department of Financial Services",
+   "benefit": "Shishu up to ₹50,000; Kishore ₹50,000 to ₹5 lakh; Tarun ₹5 lakh to ₹10 lakh; Tarun Plus ₹10 lakh to ₹20 lakh for those who repaid a Tarun loan. No collateral.",
+   "who": "Individuals, proprietors and small firms in manufacturing, trading, services and allied farm activities.",
+   "not_for": [
+    "Defaulters of any bank"
+   ],
+   "documents": [
+    "aadhaar",
+    "pan",
+    "business_plan",
+    "bank",
+    "address",
+    "udyam"
+   ],
+   "steps": [
+    "Apply at any bank, NBFC or MFI, or online on jansamarth.in / udyamimitra.in.",
+    "Keep a simple business plan and quotations ready."
+   ],
+   "official_link": "https://www.mudra.org.in/",
+   "apply_link": "https://www.jansamarth.in/",
+   "rules": {
+    "roles_any": [
+     "business_owner",
+     "street_vendor",
+     "artisan",
+     "startup_founder",
+     "job_seeker",
+     "homemaker"
+    ],
+    "age_min": 18
+   },
+   "tags": [
+    "mudra",
+    "business loan",
+    "shishu",
+    "loan",
+    "ऋण",
+    "قرض",
+    "dukaan",
+    "shop"
+   ],
+   "legacy_ids": [],
+   "helpline": "",
+   "note": "",
+   "mode": "online"
+  },
+  {
+   "slug": "stand-up-india",
+   "category": "jobs",
+   "legacy_ids": [
+    13
+   ],
+   "kind": "loan",
+   "checked": "2026-12-16",
+   "name": {
+    "en": "Stand-Up India",
+    "hi": "स्टैंड-अप इंडिया",
+    "ur": "اسٹینڈ اپ انڈیا"
+   },
+   "short": {
+    "en": "Bank loans of ₹10 lakh to ₹1 crore for women and SC/ST people starting a new business.",
+    "hi": "नया व्यवसाय शुरू करने वाली महिलाओं और एससी/एसटी लोगों को ₹10 लाख से ₹1 करोड़ तक ऋण।",
+    "ur": "نیا کاروبار شروع کرنے والی خواتین اور ایس سی/ایس ٹی لوگوں کو ₹10 لاکھ سے ₹1 کروڑ تک قرض۔"
+   },
+   "ministry": "Department of Financial Services",
+   "benefit": "Composite loan (term loan + working capital) of ₹10 lakh to ₹1 crore, up to 85% of project cost, for a greenfield enterprise in manufacturing, services, trading or agri-allied activities. Extended to 31 March 2031.",
+   "who": "Women, SC and ST entrepreneurs aged 18+, setting up a first-time (greenfield) enterprise; in a company, at least 51% must be held by such an entrepreneur.",
+   "not_for": [
+    "Bank defaulters",
+    "Expansion of an existing business"
+   ],
+   "documents": [
+    "aadhaar",
+    "pan",
+    "caste",
+    "business_plan",
+    "bank",
+    "address"
+   ],
+   "steps": [
+    "Apply on standupmitra.in or jansamarth.in, or directly at a bank branch.",
+    "Handholding agencies can help with the project report."
+   ],
+   "official_link": "https://www.standupmitra.in/",
+   "rules": {
+    "age_min": 18,
+    "roles_any": [
+     "business_owner",
+     "startup_founder",
+     "job_seeker",
+     "homemaker",
+     "artisan"
+    ],
+    "any_of": [
+     {
+      "genders": [
+       "female"
+      ]
+     },
+     {
+      "social_any": [
+       "sc",
+       "st"
+      ]
+     }
+    ]
+   },
+   "tags": [
+    "stand up",
+    "women entrepreneur",
+    "sc st loan",
+    "1 crore",
+    "उद्यमी"
+   ],
+   "helpline": "",
+   "apply_link": "https://www.standupmitra.in/",
+   "note": "",
+   "mode": "online"
+  },
+  {
+   "slug": "pmegp",
+   "category": "jobs",
+   "kind": "subsidy",
+   "checked": "2026-12-16",
+   "name": {
+    "en": "PMEGP (Employment Generation Programme)",
+    "hi": "पीएमईजीपी (रोज़गार सृजन कार्यक्रम)",
+    "ur": "پی ایم ای جی پی (روزگار پیدا کرنے کا پروگرام)"
+   },
+   "short": {
+    "en": "15% to 35% subsidy on a bank loan to start a new micro enterprise.",
+    "hi": "नया सूक्ष्म उद्यम शुरू करने के बैंक ऋण पर 15% से 35% सब्सिडी।",
+    "ur": "نیا چھوٹا کاروبار شروع کرنے کے بینک قرض پر 15% سے 35% سبسڈی۔"
+   },
+   "ministry": "Ministry of MSME (KVIC)",
+   "benefit": "Margin money subsidy of 15% (urban) / 25% (rural) for general applicants and 25% / 35% for special categories (SC, ST, OBC, women, minorities, ex-servicemen, persons with disability and others). Project cost up to ₹50 lakh (manufacturing) or ₹20 lakh (service).",
+   "who": "Any individual above 18; class 8 pass for projects above ₹10 lakh (manufacturing) or ₹5 lakh (service). New units only.",
+   "not_for": [
+    "Units that already got a government subsidy"
+   ],
+   "documents": [
+    "aadhaar",
+    "pan",
+    "business_plan",
+    "marks",
+    "caste",
+    "bank"
+   ],
+   "steps": [
+    "Apply online on the PMEGP e-portal of KVIC.",
+    "Attend the short EDP training; the bank sanctions the loan and the subsidy is kept in your account."
+   ],
+   "official_link": "https://www.kviconline.gov.in/pmegpeportal/",
+   "rules": {
+    "age_min": 18,
+    "roles_any": [
+     "business_owner",
+     "startup_founder",
+     "job_seeker",
+     "artisan",
+     "homemaker"
+    ]
+   },
+   "tags": [
+    "pmegp",
+    "kvic",
+    "subsidy loan",
+    "factory",
+    "उद्योग",
+    "صنعت"
+   ],
+   "legacy_ids": [],
+   "helpline": "",
+   "apply_link": "https://www.kviconline.gov.in/pmegpeportal/",
+   "note": "",
+   "mode": "online"
+  },
+  {
+   "slug": "pm-svanidhi",
+   "category": "jobs",
+   "kind": "loan",
+   "checked": "2026-12-16",
+   "name": {
+    "en": "PM SVANidhi (Street vendors)",
+    "hi": "पीएम स्वनिधि (रेहड़ी-पटरी विक्रेता)",
+    "ur": "پی ایم سوانِدھی (ریہڑی پٹری فروش)"
+   },
+   "short": {
+    "en": "Working-capital loans of ₹15,000, ₹25,000 and ₹50,000 for street vendors, plus a RuPay credit card.",
+    "hi": "रेहड़ी-पटरी वालों को ₹15,000, ₹25,000 और ₹50,000 का कार्यशील पूंजी ऋण, साथ में रुपे क्रेडिट कार्ड।",
+    "ur": "ریہڑی پٹری والوں کو ₹15,000، ₹25,000 اور ₹50,000 کا ورکنگ کیپیٹل قرض، ساتھ میں روپے کریڈٹ کارڈ۔"
+   },
+   "ministry": "Ministry of Housing & Urban Affairs",
+   "benefit": "Loans in three steps (₹15,000, ₹25,000, ₹50,000) with 7% interest subsidy and cashback on digital payments; a UPI-linked RuPay credit card after the second loan is repaid. Restructured in August 2025, lending extended to 31 March 2030.",
+   "who": "Street vendors with a certificate of vending / ID from the urban local body or a letter of recommendation.",
+   "not_for": [],
+   "documents": [
+    "aadhaar",
+    "vending",
+    "bank",
+    "mobile"
+   ],
+   "steps": [
+    "Apply on pmsvanidhi.mohua.gov.in or through a CSC / bank agent.",
+    "Repay on time to unlock the next, bigger loan."
+   ],
+   "official_link": "https://pmsvanidhi.mohua.gov.in/",
+   "rules": {
+    "roles_any": [
+     "street_vendor"
+    ]
+   },
+   "tags": [
+    "street vendor",
+    "rehdi",
+    "thela",
+    "ठेला",
+    "ریہڑی",
+    "svanidhi",
+    "hawker",
+    "cart",
+    "vegetables",
+    "sabzi",
+    "fruit seller",
+    "hawkers",
+    "vendor",
+    "ठेले",
+    "सब्ज़ी",
+    "सब्जी",
+    "ٹھیلا",
+    "ٹھیلے",
+    "سبزی",
+    "قرض",
+    "ऋण"
+   ],
+   "legacy_ids": [],
+   "helpline": "",
+   "apply_link": "https://pmsvanidhi.mohua.gov.in/",
+   "note": "",
+   "mode": "online"
+  },
+  {
+   "slug": "pm-vishwakarma",
+   "category": "jobs",
+   "kind": "loan",
+   "checked": "2026-06-30",
+   "name": {
+    "en": "PM Vishwakarma (Artisans)",
+    "hi": "पीएम विश्वकर्मा (कारीगर)",
+    "ur": "پی ایم وشوکرما (کاریگر)"
+   },
+   "short": {
+    "en": "Training with stipend, a ₹15,000 toolkit voucher and cheap loans up to ₹3 lakh for traditional artisans.",
+    "hi": "पारंपरिक कारीगरों को वजीफे के साथ प्रशिक्षण, ₹15,000 टूलकिट वाउचर और ₹3 लाख तक सस्ता ऋण।",
+    "ur": "روایتی کاریگروں کو وظیفے کے ساتھ تربیت، ₹15,000 ٹول کٹ واؤچر اور ₹3 لاکھ تک سستا قرض۔"
+   },
+   "ministry": "Ministry of MSME",
+   "benefit": "PM Vishwakarma certificate and ID; skill training with ₹500 a day stipend; ₹15,000 toolkit e-voucher; collateral-free loans of ₹1 lakh then ₹2 lakh at 5% concessional interest; digital and marketing support.",
+   "who": "Artisans and craftspeople aged 18+ in 18 family-based trades (carpenter, blacksmith, goldsmith, potter, cobbler, mason, tailor, barber, washerman, basket / mat maker, toy maker, boat maker, armourer, hammer and toolkit maker, locksmith, sculptor, garland maker, fishing net maker). One member per family.",
+   "not_for": [
+    "Government employees and their families",
+    "Those who took PMEGP, Mudra or SVANidhi loans in the last 5 years (unless repaid)"
+   ],
+   "documents": [
+    "aadhaar",
+    "bank",
+    "mobile",
+    "ration"
+   ],
+   "steps": [
+    "Register at a CSC on pmvishwakarma.gov.in with Aadhaar.",
+    "Verification by the gram panchayat / ULB, then district and state committees."
+   ],
+   "official_link": "https://pmvishwakarma.gov.in/",
+   "helpline": "18002677777",
+   "rules": {
+    "roles_any": [
+     "artisan"
+    ],
+    "age_min": 18,
+    "flags_none": [
+     "govt_employee"
+    ]
+   },
+   "tags": [
+    "artisan",
+    "karigar",
+    "कारीगर",
+    "کاریگر",
+    "carpenter",
+    "tailor",
+    "barber",
+    "vishwakarma"
+   ],
+   "legacy_ids": [],
+   "apply_link": "https://pmvishwakarma.gov.in/",
+   "note": "",
+   "mode": "online"
+  },
+  {
+   "slug": "startup-india-seed",
+   "category": "jobs",
+   "legacy_ids": [
+    5
+   ],
+   "kind": "cash",
+   "checked": "2026-06-30",
+   "name": {
+    "en": "Startup India Seed Fund Scheme",
+    "hi": "स्टार्टअप इंडिया सीड फंड योजना",
+    "ur": "اسٹارٹ اپ انڈیا سیڈ فنڈ اسکیم"
+   },
+   "short": {
+    "en": "Up to ₹20 lakh grant for a prototype and up to ₹50 lakh for launch, through incubators.",
+    "hi": "इनक्यूबेटर के ज़रिए प्रोटोटाइप के लिए ₹20 लाख तक अनुदान और लॉन्च के लिए ₹50 लाख तक।",
+    "ur": "انکیوبیٹر کے ذریعے پروٹوٹائپ کے لیے ₹20 لاکھ تک گرانٹ اور لانچ کے لیے ₹50 لاکھ تک۔"
+   },
+   "ministry": "DPIIT, Ministry of Commerce & Industry",
+   "benefit": "Up to ₹20 lakh as a grant for proof of concept / prototype and up to ₹50 lakh through convertible debentures or debt for market entry and scaling.",
+   "who": "DPIIT-recognised startups incorporated not more than 2 years before applying, with a scalable tech-based idea.",
+   "not_for": [
+    "Startups that already got more than ₹10 lakh from other government schemes"
+   ],
+   "documents": [
+    "startup_dpiit",
+    "business_plan",
+    "pan",
+    "bank"
+   ],
+   "steps": [
+    "Get DPIIT recognition on startupindia.gov.in.",
+    "Apply to up to three incubators on seedfund.startupindia.gov.in."
+   ],
+   "official_link": "https://seedfund.startupindia.gov.in/",
+   "rules": {
+    "roles_any": [
+     "startup_founder"
+    ]
+   },
+   "tags": [
+    "startup",
+    "seed fund",
+    "grant",
+    "dpiit",
+    "स्टार्टअप"
+   ],
+   "helpline": "",
+   "apply_link": "https://seedfund.startupindia.gov.in/",
+   "note": "",
+   "mode": "online"
+  },
+  {
+   "slug": "cgtmse",
+   "category": "jobs",
+   "kind": "loan",
+   "checked": "2026-06-30",
+   "name": {
+    "en": "CGTMSE (Collateral-free MSE loans)",
+    "hi": "सीजीटीएमएसई (बिना गारंटी एमएसई ऋण)",
+    "ur": "سی جی ٹی ایم ایس ای (بغیر ضمانت ایم ایس ای قرض)"
+   },
+   "short": {
+    "en": "Government credit guarantee so banks lend to micro and small businesses without collateral.",
+    "hi": "सरकारी क्रेडिट गारंटी ताकि बैंक सूक्ष्म व लघु व्यवसायों को बिना गिरवी ऋण दें।",
+    "ur": "سرکاری کریڈٹ گارنٹی تاکہ بینک مائیکرو اور چھوٹے کاروبار کو بغیر گروی قرض دیں۔"
+   },
+   "ministry": "Ministry of MSME / SIDBI",
+   "benefit": "Guarantee cover on loans up to ₹10 crore (raised in Budget 2025-26) for micro and small enterprises; higher cover for women, SC/ST and north-east borrowers.",
+   "who": "New and existing micro and small enterprises in manufacturing and services (Udyam registered).",
+   "not_for": [],
+   "documents": [
+    "udyam",
+    "pan",
+    "aadhaar",
+    "business_plan",
+    "bank"
+   ],
+   "steps": [
+    "Ask your bank for a CGTMSE-covered loan; the bank applies for the guarantee."
+   ],
+   "official_link": "https://www.cgtmse.in/",
+   "mode": "offline",
+   "rules": {
+    "roles_any": [
+     "business_owner",
+     "startup_founder"
+    ]
+   },
+   "tags": [
+    "msme",
+    "collateral free",
+    "guarantee",
+    "udyam"
+   ],
+   "legacy_ids": [],
+   "helpline": "",
+   "apply_link": "https://www.cgtmse.in/",
+   "note": ""
+  },
+  {
+   "slug": "pmkvy",
+   "category": "jobs",
+   "legacy_ids": [
+    8
+   ],
+   "kind": "service",
+   "checked": "2026-06-30",
+   "name": {
+    "en": "PMKVY 4.0 / Skill India (Free skill training)",
+    "hi": "पीएमकेवीवाई 4.0 / स्किल इंडिया (मुफ्त कौशल प्रशिक्षण)",
+    "ur": "پی ایم کے وی وائی 4.0 / اسکل انڈیا (مفت ہنر تربیت)"
+   },
+   "short": {
+    "en": "Free short-term job skill courses with a government certificate.",
+    "hi": "सरकारी प्रमाणपत्र के साथ मुफ्त अल्पकालिक रोज़गार कौशल कोर्स।",
+    "ur": "سرکاری سرٹیفکیٹ کے ساتھ مفت مختصر مدتی روزگار ہنر کورس۔"
+   },
+   "ministry": "Ministry of Skill Development & Entrepreneurship",
+   "benefit": "Free training and assessment in hundreds of job roles (including AI, drones and green jobs), recognition of prior learning and help with placement.",
+   "who": "Indian youth aged 15 to 59, school or college dropouts and unemployed people.",
+   "not_for": [],
+   "documents": [
+    "aadhaar",
+    "bank",
+    "marks",
+    "photo"
+   ],
+   "steps": [
+    "Sign up on skillindiadigital.gov.in and find a training centre near you.",
+    "Finish the course and assessment to get your certificate."
+   ],
+   "official_link": "https://www.skillindiadigital.gov.in/",
+   "rules": {
+    "age_min": 15,
+    "age_max": 59
+   },
+   "tags": [
+    "skill",
+    "training",
+    "course",
+    "कौशल",
+    "ہنر",
+    "certificate",
+    "job"
+   ],
+   "helpline": "",
+   "apply_link": "https://www.skillindiadigital.gov.in/",
+   "note": "",
+   "mode": "online"
+  },
+  {
+   "slug": "ddu-gky",
+   "category": "jobs",
+   "kind": "service",
+   "checked": "2026-06-30",
+   "name": {
+    "en": "DDU-GKY (Rural youth skills & jobs)",
+    "hi": "डीडीयू-जीकेवाई (ग्रामीण युवा कौशल व रोज़गार)",
+    "ur": "ڈی ڈی یو-جی کے وائی (دیہی نوجوان ہنر اور روزگار)"
+   },
+   "short": {
+    "en": "Free residential job training with placement for poor rural youth.",
+    "hi": "गरीब ग्रामीण युवाओं को प्लेसमेंट के साथ मुफ्त आवासीय रोज़गार प्रशिक्षण।",
+    "ur": "غریب دیہی نوجوانوں کو پلیسمنٹ کے ساتھ مفت رہائشی روزگار تربیت۔"
+   },
+   "ministry": "Ministry of Rural Development",
+   "benefit": "Free training, food, stay, uniforms and a placement guarantee for at least 70% of trainees.",
+   "who": "Rural youth aged 15 to 35 from poor families (up to 45 for women, SC/ST, persons with disability and some other groups).",
+   "not_for": [],
+   "documents": [
+    "aadhaar",
+    "job_card",
+    "ration",
+    "marks"
+   ],
+   "steps": [
+    "Contact the state rural livelihoods mission or a DDU-GKY training partner near you."
+   ],
+   "official_link": "https://ddugky.gov.in/",
+   "mode": "offline",
+   "rules": {
+    "area": [
+     "rural"
+    ],
+    "age_min": 15,
+    "age_max": 45,
+    "income_max": 300000
+   },
+   "tags": [
+    "rural youth",
+    "placement",
+    "training",
+    "naukri",
+    "नौकरी"
+   ],
+   "legacy_ids": [],
+   "helpline": "",
+   "apply_link": "https://ddugky.gov.in/",
+   "note": ""
+  },
+  {
+   "slug": "naps",
+   "category": "jobs",
+   "kind": "cash",
+   "checked": "2026-06-30",
+   "name": {
+    "en": "Apprenticeship (NAPS / NATS)",
+    "hi": "अप्रेंटिसशिप (एनएपीएस / एनएटीएस)",
+    "ur": "اپرنٹس شپ (این اے پی ایس / این اے ٹی ایس)"
+   },
+   "short": {
+    "en": "Paid on-the-job training in companies, with part of the stipend paid by the government.",
+    "hi": "कंपनियों में वजीफे के साथ काम पर प्रशिक्षण, वजीफे का कुछ हिस्सा सरकार देती है।",
+    "ur": "کمپنیوں میں وظیفے کے ساتھ کام پر تربیت، وظیفے کا کچھ حصہ حکومت دیتی ہے۔"
+   },
+   "ministry": "Ministry of Skill Development / Ministry of Education",
+   "benefit": "Monthly stipend during apprenticeship, with a government share paid by DBT; certificate at the end.",
+   "who": "Youth aged 14+ (school pass, ITI, diploma or graduates; NATS for graduates and diploma holders).",
+   "not_for": [],
+   "documents": [
+    "aadhaar",
+    "marks",
+    "bank"
+   ],
+   "steps": [
+    "Register on apprenticeshipindia.gov.in (or nats.education.gov.in for graduates) and apply to openings."
+   ],
+   "official_link": "https://www.apprenticeshipindia.gov.in/",
+   "rules": {
+    "age_min": 14,
+    "roles_any": [
+     "student",
+     "job_seeker"
+    ]
+   },
+   "tags": [
+    "apprentice",
+    "stipend",
+    "iti",
+    "diploma",
+    "प्रशिक्षु"
+   ],
+   "legacy_ids": [],
+   "helpline": "",
+   "apply_link": "https://www.apprenticeshipindia.gov.in/",
+   "note": "",
+   "mode": "online"
+  },
+  {
+   "slug": "pm-internship",
+   "category": "jobs",
+   "kind": "cash",
+   "checked": "2026-12-16",
+   "name": {
+    "en": "PM Internship Scheme",
+    "hi": "प्रधानमंत्री इंटर्नशिप योजना",
+    "ur": "پردھان منتری انٹرن شپ اسکیم"
+   },
+   "short": {
+    "en": "Internships in top companies with ₹9,000 a month stipend (from March 2026).",
+    "hi": "बड़ी कंपनियों में ₹9,000 मासिक वजीफे के साथ इंटर्नशिप (मार्च 2026 से)।",
+    "ur": "بڑی کمپنیوں میں ₹9,000 ماہانہ وظیفے کے ساتھ انٹرن شپ (مارچ 2026 سے)۔"
+   },
+   "ministry": "Ministry of Corporate Affairs",
+   "benefit": "Monthly stipend raised to ₹9,000 (government share by DBT plus company share) for internships of about 6 to 9 months, a one-time joining grant and insurance cover.",
+   "who": "Indian youth (age limit widened to about 18-25 in the 2026 revamp) who are not in full-time jobs or full-time education; family income and other limits apply.",
+   "not_for": [
+    "Those with a family member in a permanent government job",
+    "Graduates of IITs, IIMs and similar institutes, and holders of professional degrees like CA, MBBS"
+   ],
+   "documents": [
+    "aadhaar",
+    "marks",
+    "bank",
+    "mobile"
+   ],
+   "note": "The scheme was revamped in 2026 (higher stipend, shorter internships, wider age limit). Check the portal for the current rules.",
+   "steps": [
+    "Register on pminternship.mca.gov.in with Aadhaar-linked mobile.",
+    "Apply to up to the allowed number of internships by sector and district."
+   ],
+   "official_link": "https://pminternship.mca.gov.in/",
+   "rules": {
+    "age_min": 18,
+    "age_max": 25,
+    "roles_any": [
+     "job_seeker",
+     "student"
+    ],
+    "flags_none": [
+     "govt_employee"
+    ]
+   },
+   "tags": [
+    "internship",
+    "intern",
+    "stipend",
+    "9000",
+    "इंटर्नशिप"
+   ],
+   "legacy_ids": [],
+   "helpline": "",
+   "apply_link": "https://pminternship.mca.gov.in/",
+   "mode": "online"
+  },
+  {
+   "slug": "pm-vbry",
+   "category": "jobs",
+   "kind": "cash",
+   "checked": "2026-12-16",
+   "name": {
+    "en": "PM Viksit Bharat Rozgar Yojana (First job incentive)",
+    "hi": "पीएम विकसित भारत रोज़गार योजना (पहली नौकरी प्रोत्साहन)",
+    "ur": "پی ایم وکست بھارت روزگار یوجنا (پہلی نوکری کی ترغیب)"
+   },
+   "short": {
+    "en": "Up to ₹15,000 for first-time employees registered with EPFO, earning up to ₹1 lakh a month.",
+    "hi": "ईपीएफओ में पहली बार पंजीकृत, ₹1 लाख मासिक तक कमाने वाले कर्मचारियों को ₹15,000 तक।",
+    "ur": "ای پی ایف او میں پہلی بار رجسٹرڈ، ₹1 لاکھ ماہانہ تک کمانے والے ملازمین کو ₹15,000 تک۔"
+   },
+   "ministry": "Ministry of Labour & Employment",
+   "benefit": "One month's EPF wage, up to ₹15,000, in two instalments (after 6 and 12 months of service and a financial literacy course). Employers also get an incentive for new jobs. For jobs from 1 August 2025.",
+   "who": "First-time employees joining EPFO with monthly wages up to ₹1 lakh.",
+   "not_for": [
+    "Government employees"
+   ],
+   "documents": [
+    "aadhaar",
+    "bank",
+    "uan"
+   ],
+   "steps": [
+    "Your employer registers you with EPFO; activate your UAN with face authentication.",
+    "Complete the financial literacy course when asked."
+   ],
+   "official_link": "https://www.epfindia.gov.in/",
+   "rules": {
+    "roles_any": [
+     "salaried_private"
+    ],
+    "flags_all": [
+     "first_job"
+    ],
+    "income_max": 1200000
+   },
+   "tags": [
+    "epfo",
+    "first job",
+    "employment",
+    "15000",
+    "pf",
+    "नौकरी"
+   ],
+   "legacy_ids": [],
+   "helpline": "",
+   "apply_link": "https://www.epfindia.gov.in/",
+   "note": "",
+   "mode": "online"
+  },
+  {
+   "slug": "nsp",
+   "category": "education",
+   "legacy_ids": [
+    9
+   ],
+   "kind": "cash",
+   "checked": "2026-06-30",
+   "name": {
+    "en": "National Scholarship Portal (NSP)",
+    "hi": "राष्ट्रीय छात्रवृत्ति पोर्टल (एनएसपी)",
+    "ur": "قومی اسکالرشپ پورٹل (این ایس پی)"
+   },
+   "short": {
+    "en": "One portal for central and many state scholarships for school and college students.",
+    "hi": "स्कूल और कॉलेज छात्रों के लिए केंद्र और कई राज्यों की छात्रवृत्तियों का एक पोर्टल।",
+    "ur": "اسکول اور کالج کے طلبہ کے لیے مرکز اور کئی ریاستوں کے وظائف کا ایک پورٹل۔"
+   },
+   "ministry": "Ministry of Electronics & IT / Ministry of Education",
+   "benefit": "Apply once with a One Time Registration (OTR) number for pre-matric, post-matric, merit-cum-means and other scholarships, paid by DBT.",
+   "who": "Students from class 1 to PhD, depending on each scholarship's rules (income, marks, category).",
+   "not_for": [],
+   "documents": [
+    "aadhaar",
+    "marks",
+    "income",
+    "caste",
+    "bank",
+    "fees"
+   ],
+   "steps": [
+    "Get an OTR number on scholarships.gov.in (face authentication via the NSP OTR app).",
+    "Fill the application in the open window (usually July to November).",
+    "Your institute and district verify it before payment."
+   ],
+   "official_link": "https://scholarships.gov.in/",
+   "rules": {
+    "roles_any": [
+     "student"
+    ]
+   },
+   "tags": [
+    "scholarship",
+    "chhatravriti",
+    "छात्रवृत्ति",
+    "وظیفہ",
+    "nsp",
+    "student"
+   ],
+   "helpline": "",
+   "apply_link": "https://scholarships.gov.in/",
+   "note": "",
+   "mode": "online"
+  },
+  {
+   "slug": "central-sector-scholarship",
+   "category": "education",
+   "kind": "cash",
+   "checked": "2026-06-30",
+   "name": {
+    "en": "Central Sector Scholarship (College students)",
+    "hi": "केंद्रीय क्षेत्र छात्रवृत्ति (कॉलेज छात्र)",
+    "ur": "مرکزی شعبہ وظیفہ (کالج طلبہ)"
+   },
+   "short": {
+    "en": "₹12,000 a year in graduation and ₹20,000 in post-graduation for top class 12 students.",
+    "hi": "12वीं के मेधावी छात्रों को स्नातक में ₹12,000 और स्नातकोत्तर में ₹20,000 सालाना।",
+    "ur": "12ویں کے ہونہار طلبہ کو گریجویشن میں ₹12,000 اور پوسٹ گریجویشن میں ₹20,000 سالانہ۔"
+   },
+   "ministry": "Ministry of Education",
+   "benefit": "₹12,000 a year for the first three years of a degree and ₹20,000 a year in PG (and 4th/5th year of professional courses).",
+   "who": "Students above the 80th percentile in their class 12 board, in regular college courses, with family income up to ₹4.5 lakh a year.",
+   "not_for": [
+    "Students in correspondence / distance courses"
+   ],
+   "documents": [
+    "aadhaar",
+    "marks",
+    "income",
+    "admission",
+    "bank"
+   ],
+   "steps": [
+    "Apply on scholarships.gov.in in the open window and renew every year."
+   ],
+   "official_link": "https://scholarships.gov.in/",
+   "rules": {
+    "roles_any": [
+     "student"
+    ],
+    "study_any": [
+     "college"
+    ],
+    "income_max": 450000
+   },
+   "tags": [
+    "college scholarship",
+    "merit",
+    "12000",
+    "छात्रवृत्ति"
+   ],
+   "legacy_ids": [],
+   "helpline": "",
+   "apply_link": "https://scholarships.gov.in/",
+   "note": "",
+   "mode": "online"
+  },
+  {
+   "slug": "pm-yasasvi",
+   "category": "education",
+   "kind": "cash",
+   "checked": "2026-06-30",
+   "name": {
+    "en": "PM YASASVI (OBC, EBC, DNT students)",
+    "hi": "पीएम यशस्वी (ओबीसी, ईबीसी, डीएनटी छात्र)",
+    "ur": "پی ایم یشسوی (او بی سی، ای بی سی، ڈی این ٹی طلبہ)"
+   },
+   "short": {
+    "en": "Pre-matric, post-matric and top-class scholarships for OBC, EBC and DNT students.",
+    "hi": "ओबीसी, ईबीसी और डीएनटी छात्रों के लिए प्री-मैट्रिक, पोस्ट-मैट्रिक और टॉप क्लास छात्रवृत्ति।",
+    "ur": "او بی سی، ای بی سی اور ڈی این ٹی طلبہ کے لیے پری میٹرک، پوسٹ میٹرک اور ٹاپ کلاس وظیفہ۔"
+   },
+   "ministry": "Ministry of Social Justice & Empowerment",
+   "benefit": "Scholarships for school and college study, and full fee plus allowances in top-class schools and colleges.",
+   "who": "OBC, EBC and DNT students with family income up to ₹2.5 lakh a year.",
+   "not_for": [],
+   "documents": [
+    "aadhaar",
+    "caste",
+    "income",
+    "marks",
+    "bank"
+   ],
+   "steps": [
+    "Apply on scholarships.gov.in or your state scholarship portal."
+   ],
+   "official_link": "https://socialjustice.gov.in/",
+   "apply_link": "https://scholarships.gov.in/",
+   "rules": {
+    "roles_any": [
+     "student"
+    ],
+    "social_any": [
+     "obc"
+    ],
+    "income_max": 250000
+   },
+   "tags": [
+    "obc scholarship",
+    "yasasvi",
+    "ebc",
+    "dnt"
+   ],
+   "legacy_ids": [],
+   "helpline": "",
+   "note": "",
+   "mode": "online"
+  },
+  {
+   "slug": "post-matric-sc",
+   "category": "education",
+   "kind": "cash",
+   "checked": "2026-06-30",
+   "name": {
+    "en": "Post-Matric Scholarship for SC students",
+    "hi": "अनुसूचित जाति छात्रों के लिए पोस्ट-मैट्रिक छात्रवृत्ति",
+    "ur": "ایس سی طلبہ کے لیے پوسٹ میٹرک وظیفہ"
+   },
+   "short": {
+    "en": "Fees and maintenance allowance for SC students from class 11 to PhD.",
+    "hi": "11वीं से पीएचडी तक अनुसूचित जाति छात्रों को फीस और भत्ता।",
+    "ur": "11ویں سے پی ایچ ڈی تک ایس سی طلبہ کو فیس اور الاؤنس۔"
+   },
+   "ministry": "Ministry of Social Justice & Empowerment",
+   "benefit": "Compulsory non-refundable fees and an academic allowance, paid by DBT.",
+   "who": "SC students in class 11 and above with family income up to ₹2.5 lakh a year.",
+   "not_for": [],
+   "documents": [
+    "aadhaar",
+    "caste",
+    "income",
+    "marks",
+    "fees",
+    "bank"
+   ],
+   "steps": [
+    "Apply on your state scholarship portal or scholarships.gov.in."
+   ],
+   "official_link": "https://scholarships.gov.in/",
+   "rules": {
+    "roles_any": [
+     "student"
+    ],
+    "social_any": [
+     "sc"
+    ],
+    "income_max": 250000,
+    "study_any": [
+     "school_9_12",
+     "college"
+    ]
+   },
+   "tags": [
+    "sc scholarship",
+    "post matric",
+    "dalit",
+    "छात्रवृत्ति"
+   ],
+   "legacy_ids": [],
+   "helpline": "",
+   "apply_link": "https://scholarships.gov.in/",
+   "note": "",
+   "mode": "online"
+  },
+  {
+   "slug": "st-scholarship",
+   "category": "education",
+   "kind": "cash",
+   "checked": "2026-06-30",
+   "name": {
+    "en": "Pre & Post-Matric Scholarship for ST students",
+    "hi": "अनुसूचित जनजाति छात्रों के लिए प्री व पोस्ट-मैट्रिक छात्रवृत्ति",
+    "ur": "ایس ٹی طلبہ کے لیے پری اور پوسٹ میٹرک وظیفہ"
+   },
+   "short": {
+    "en": "Scholarships for ST students from class 9 onwards.",
+    "hi": "कक्षा 9 से आगे अनुसूचित जनजाति छात्रों को छात्रवृत्ति।",
+    "ur": "نویں جماعت سے آگے ایس ٹی طلبہ کو وظیفہ۔"
+   },
+   "ministry": "Ministry of Tribal Affairs",
+   "benefit": "Pre-matric (class 9-10) and post-matric (class 11 onwards) scholarships covering fees and allowances.",
+   "who": "ST students with family income up to ₹2.5 lakh a year.",
+   "not_for": [],
+   "documents": [
+    "aadhaar",
+    "caste",
+    "income",
+    "marks",
+    "bank"
+   ],
+   "steps": [
+    "Apply on your state tribal welfare scholarship portal or scholarships.gov.in."
+   ],
+   "official_link": "https://tribal.nic.in/",
+   "rules": {
+    "roles_any": [
+     "student"
+    ],
+    "social_any": [
+     "st"
+    ],
+    "income_max": 250000,
+    "study_any": [
+     "school_9_12",
+     "college"
+    ]
+   },
+   "tags": [
+    "st scholarship",
+    "tribal",
+    "adivasi",
+    "आदिवासी"
+   ],
+   "legacy_ids": [],
+   "helpline": "",
+   "apply_link": "https://tribal.nic.in/",
+   "note": "",
+   "mode": "online"
+  },
+  {
+   "slug": "minority-scholarship",
+   "category": "education",
+   "kind": "cash",
+   "checked": "2026-06-30",
+   "name": {
+    "en": "Scholarships for minority students",
+    "hi": "अल्पसंख्यक छात्रों के लिए छात्रवृत्ति",
+    "ur": "اقلیتی طلبہ کے لیے وظائف"
+   },
+   "short": {
+    "en": "Post-matric and merit-cum-means scholarships for students from notified minorities.",
+    "hi": "अधिसूचित अल्पसंख्यक समुदायों के छात्रों के लिए पोस्ट-मैट्रिक और मेरिट-कम-मीन्स छात्रवृत्ति।",
+    "ur": "نوٹیفائیڈ اقلیتی برادریوں کے طلبہ کے لیے پوسٹ میٹرک اور میرٹ کم مینز وظائف۔"
+   },
+   "ministry": "Ministry of Minority Affairs",
+   "benefit": "Admission / tuition fee and maintenance allowance; 30% of scholarships are earmarked for girls.",
+   "who": "Muslim, Christian, Sikh, Buddhist, Jain and Parsi students with at least 50% marks; post-matric family income up to ₹2 lakh, merit-cum-means (professional courses) up to ₹2.5 lakh.",
+   "not_for": [],
+   "documents": [
+    "aadhaar",
+    "marks",
+    "income",
+    "self_declaration",
+    "fees",
+    "bank"
+   ],
+   "steps": [
+    "Apply on scholarships.gov.in when the window opens."
+   ],
+   "official_link": "https://scholarships.gov.in/",
+   "rules": {
+    "roles_any": [
+     "student"
+    ],
+    "minority": true,
+    "income_max": 250000,
+    "study_any": [
+     "school_9_12",
+     "college"
+    ]
+   },
+   "tags": [
+    "minority",
+    "muslim",
+    "scholarship",
+    "अल्पसंख्यक",
+    "اقلیت",
+    "وظیفہ"
+   ],
+   "legacy_ids": [],
+   "helpline": "",
+   "apply_link": "https://scholarships.gov.in/",
+   "note": "",
+   "mode": "online"
+  },
+  {
+   "slug": "pm-vidyalaxmi",
+   "category": "education",
+   "legacy_ids": [
+    2
+   ],
+   "kind": "loan",
+   "checked": "2026-06-30",
+   "name": {
+    "en": "PM Vidyalaxmi (Education loans)",
+    "hi": "पीएम विद्यालक्ष्मी (शिक्षा ऋण)",
+    "ur": "پی ایم ودیالکشمی (تعلیمی قرض)"
+   },
+   "short": {
+    "en": "Collateral-free education loans for top institutes, with 3% interest help up to ₹8 lakh family income.",
+    "hi": "शीर्ष संस्थानों के लिए बिना गारंटी शिक्षा ऋण, ₹8 लाख तक पारिवारिक आय पर 3% ब्याज सहायता।",
+    "ur": "اعلیٰ اداروں کے لیے بغیر ضمانت تعلیمی قرض، ₹8 لاکھ تک خاندانی آمدنی پر 3% سود میں مدد۔"
+   },
+   "ministry": "Department of Higher Education",
+   "benefit": "Collateral-free, guarantor-free loans for full fees and costs; 75% credit guarantee on loans up to ₹7.5 lakh; 3% interest subvention on loans up to ₹10 lakh for family income up to ₹8 lakh (full interest help up to ₹4.5 lakh income under PM-USP CSIS).",
+   "who": "Students admitted to top-ranked higher education institutions (NIRF-ranked and others notified each year).",
+   "not_for": [],
+   "documents": [
+    "aadhaar",
+    "admission",
+    "income",
+    "marks",
+    "pan",
+    "bank"
+   ],
+   "steps": [
+    "Apply on pmvidyalaxmi.co.in (one form, many banks).",
+    "Track the loan and interest subvention on the same portal."
+   ],
+   "official_link": "https://pmvidyalaxmi.co.in/",
+   "rules": {
+    "roles_any": [
+     "student"
+    ],
+    "study_any": [
+     "college"
+    ]
+   },
+   "tags": [
+    "education loan",
+    "vidyalaxmi",
+    "student loan",
+    "शिक्षा ऋण",
+    "تعلیمی قرض"
+   ],
+   "helpline": "",
+   "apply_link": "https://pmvidyalaxmi.co.in/",
+   "note": "",
+   "mode": "online"
+  },
+  {
+   "slug": "nmmss",
+   "category": "education",
+   "kind": "cash",
+   "checked": "2026-06-30",
+   "name": {
+    "en": "National Means-cum-Merit Scholarship",
+    "hi": "राष्ट्रीय साधन-सह-मेधा छात्रवृत्ति",
+    "ur": "قومی ذرائع و میرٹ وظیفہ"
+   },
+   "short": {
+    "en": "₹12,000 a year from class 9 to 12 for bright students from low-income families.",
+    "hi": "कम आय वाले परिवारों के मेधावी छात्रों को कक्षा 9 से 12 तक ₹12,000 सालाना।",
+    "ur": "کم آمدنی والے خاندانوں کے ہونہار طلبہ کو نویں سے بارہویں تک ₹12,000 سالانہ۔"
+   },
+   "ministry": "Ministry of Education",
+   "benefit": "₹12,000 a year for four years (class 9 to 12) in government, aided and local body schools.",
+   "who": "Students who clear the state NMMS exam in class 8, with family income up to ₹3.5 lakh and at least 55% in class 7 (5% relaxation for SC/ST).",
+   "not_for": [
+    "Students in private unaided schools, KVs, JNVs and residential schools"
+   ],
+   "documents": [
+    "aadhaar",
+    "marks",
+    "income",
+    "bank"
+   ],
+   "steps": [
+    "Take the NMMS exam conducted by your state in class 8.",
+    "Selected students apply on scholarships.gov.in."
+   ],
+   "official_link": "https://scholarships.gov.in/",
+   "rules": {
+    "roles_any": [
+     "student"
+    ],
+    "study_any": [
+     "school_1_8",
+     "school_9_12"
+    ],
+    "income_max": 350000
+   },
+   "tags": [
+    "nmms",
+    "merit",
+    "class 8",
+    "school scholarship"
+   ],
+   "legacy_ids": [],
+   "helpline": "",
+   "apply_link": "https://scholarships.gov.in/",
+   "note": "",
+   "mode": "online"
+  },
+  {
+   "slug": "aicte-pragati",
+   "category": "education",
+   "kind": "cash",
+   "checked": "2026-06-30",
+   "name": {
+    "en": "AICTE Pragati (Girls in technical education)",
+    "hi": "एआईसीटीई प्रगति (तकनीकी शिक्षा में छात्राएं)",
+    "ur": "اے آئی سی ٹی ای پرگتی (تکنیکی تعلیم میں طالبات)"
+   },
+   "short": {
+    "en": "₹50,000 a year for girls in AICTE-approved degree or diploma courses.",
+    "hi": "एआईसीटीई मान्यता प्राप्त डिग्री या डिप्लोमा कोर्स की छात्राओं को ₹50,000 सालाना।",
+    "ur": "اے آئی سی ٹی ای منظور شدہ ڈگری یا ڈپلومہ کورس کی طالبات کو ₹50,000 سالانہ۔"
+   },
+   "ministry": "AICTE, Ministry of Education",
+   "benefit": "₹50,000 a year for fees, books, equipment and more.",
+   "who": "Girls (up to two per family) admitted to first or second year (lateral) of an AICTE-approved technical degree or diploma, with family income up to ₹8 lakh.",
+   "not_for": [],
+   "documents": [
+    "aadhaar",
+    "admission",
+    "income",
+    "marks",
+    "bank"
+   ],
+   "steps": [
+    "Apply on scholarships.gov.in under AICTE schemes."
+   ],
+   "official_link": "https://www.aicte-india.org/",
+   "apply_link": "https://scholarships.gov.in/",
+   "rules": {
+    "roles_any": [
+     "student"
+    ],
+    "genders": [
+     "female"
+    ],
+    "study_any": [
+     "college"
+    ],
+    "income_max": 800000
+   },
+   "tags": [
+    "girls",
+    "engineering",
+    "pragati",
+    "diploma",
+    "छात्रा"
+   ],
+   "legacy_ids": [],
+   "helpline": "",
+   "note": "",
+   "mode": "online"
+  },
+  {
+   "slug": "aicte-saksham",
+   "category": "disability",
+   "kind": "cash",
+   "checked": "2026-06-30",
+   "name": {
+    "en": "AICTE Saksham (Students with disability)",
+    "hi": "एआईसीटीई सक्षम (दिव्यांग छात्र)",
+    "ur": "اے آئی سی ٹی ای سکشم (معذور طلبہ)"
+   },
+   "short": {
+    "en": "₹50,000 a year for students with 40%+ disability in technical courses.",
+    "hi": "तकनीकी कोर्स में 40% या अधिक दिव्यांगता वाले छात्रों को ₹50,000 सालाना।",
+    "ur": "تکنیکی کورس میں 40% یا زیادہ معذوری والے طلبہ کو ₹50,000 سالانہ۔"
+   },
+   "ministry": "AICTE, Ministry of Education",
+   "benefit": "₹50,000 a year for fees, books and devices.",
+   "who": "Students with 40% or more disability in AICTE-approved technical degree or diploma courses, family income up to ₹8 lakh.",
+   "not_for": [],
+   "documents": [
+    "aadhaar",
+    "disability",
+    "admission",
+    "income",
+    "bank"
+   ],
+   "steps": [
+    "Apply on scholarships.gov.in under AICTE schemes."
+   ],
+   "official_link": "https://www.aicte-india.org/",
+   "apply_link": "https://scholarships.gov.in/",
+   "rules": {
+    "roles_any": [
+     "student"
+    ],
+    "flags_all": [
+     "disability"
+    ],
+    "study_any": [
+     "college"
+    ],
+    "income_max": 800000
+   },
+   "tags": [
+    "disability",
+    "saksham",
+    "divyang student",
+    "दिव्यांग"
+   ],
+   "legacy_ids": [],
+   "helpline": "",
+   "note": "",
+   "mode": "online"
+  },
+  {
+   "slug": "pm-poshan",
+   "category": "education",
+   "legacy_ids": [
+    12
+   ],
+   "kind": "kind",
+   "checked": "2026-06-30",
+   "name": {
+    "en": "PM POSHAN (Mid-day meal)",
+    "hi": "पीएम पोषण (मध्याह्न भोजन)",
+    "ur": "پی ایم پوشن (دوپہر کا کھانا)"
+   },
+   "short": {
+    "en": "Free hot cooked lunch for children in government and aided schools.",
+    "hi": "सरकारी और सहायता प्राप्त स्कूलों में बच्चों को मुफ्त गरम पका हुआ भोजन।",
+    "ur": "سرکاری اور امداد یافتہ اسکولوں میں بچوں کو مفت گرم پکا ہوا کھانا۔"
+   },
+   "ministry": "Ministry of Education",
+   "benefit": "One free hot cooked meal on every school day.",
+   "who": "Children in Bal Vatika and classes 1 to 8 in government and government-aided schools.",
+   "not_for": [],
+   "documents": [],
+   "steps": [
+    "Enrol your child in a government or aided school; the meal is given automatically."
+   ],
+   "official_link": "https://pmposhan.education.gov.in/",
+   "mode": "offline",
+   "rules": {
+    "any_of": [
+     {
+      "study_any": [
+       "school_1_8"
+      ]
+     },
+     {
+      "flags_all": [
+       "child_6_14"
+      ]
+     }
+    ]
+   },
+   "tags": [
+    "mid day meal",
+    "school food",
+    "midday",
+    "भोजन",
+    "کھانا"
+   ],
+   "helpline": "",
+   "apply_link": "https://pmposhan.education.gov.in/",
+   "note": ""
+  },
+  {
+   "slug": "one-stop-centre",
+   "category": "women",
+   "kind": "service",
+   "checked": "2026-06-30",
+   "name": {
+    "en": "Sakhi One Stop Centre & Women Helpline 181",
+    "hi": "सखी वन स्टॉप सेंटर और महिला हेल्पलाइन 181",
+    "ur": "سکھی ون اسٹاپ سینٹر اور خواتین ہیلپ لائن 181"
+   },
+   "short": {
+    "en": "Free help under one roof for women facing violence: police, medical, legal aid and shelter.",
+    "hi": "हिंसा झेल रही महिलाओं को एक छत के नीचे मुफ्त मदद: पुलिस, चिकित्सा, कानूनी सहायता और आश्रय।",
+    "ur": "تشدد کا سامنا کرنے والی خواتین کو ایک چھت تلے مفت مدد: پولیس، طبی، قانونی امداد اور پناہ۔"
+   },
+   "ministry": "Ministry of Women & Child Development (Mission Shakti)",
+   "benefit": "24x7 helpline 181, and One Stop Centres in every district with medical aid, police help, legal aid, counselling and temporary shelter, free of cost.",
+   "who": "Any woman or girl facing violence, at home or outside.",
+   "not_for": [],
+   "documents": [],
+   "steps": [
+    "Call 181 (or 112 in an emergency).",
+    "Or walk into the Sakhi One Stop Centre in your district."
+   ],
+   "official_link": "https://wcd.gov.in/",
+   "helpline": "181 / 112",
+   "mode": "offline",
+   "rules": {
+    "genders": [
+     "female"
+    ]
+   },
+   "tags": [
+    "women helpline",
+    "181",
+    "violence",
+    "sakhi",
+    "safety",
+    "महिला",
+    "خواتین"
+   ],
+   "legacy_ids": [],
+   "apply_link": "https://wcd.gov.in/",
+   "note": ""
+  },
+  {
+   "slug": "mission-vatsalya",
+   "category": "women",
+   "kind": "service",
+   "checked": "2026-06-30",
+   "name": {
+    "en": "Mission Vatsalya & Childline 1098",
+    "hi": "मिशन वात्सल्य और चाइल्डलाइन 1098",
+    "ur": "مشن واتسلیہ اور چائلڈ لائن 1098"
+   },
+   "short": {
+    "en": "Care and protection for children in need, with sponsorship and a 24x7 child helpline.",
+    "hi": "ज़रूरतमंद बच्चों की देखभाल और सुरक्षा, स्पॉन्सरशिप और 24x7 चाइल्ड हेल्पलाइन।",
+    "ur": "ضرورت مند بچوں کی دیکھ بھال اور حفاظت، اسپانسرشپ اور 24x7 چائلڈ ہیلپ لائن۔"
+   },
+   "ministry": "Ministry of Women & Child Development",
+   "benefit": "Monthly sponsorship support for vulnerable children living with families, foster care, child care institutions and the 1098 helpline.",
+   "who": "Children in difficult circumstances (orphans, children of widows / very poor families, child labourers and others).",
+   "not_for": [],
+   "documents": [
+    "aadhaar",
+    "birth_cert",
+    "income",
+    "bank"
+   ],
+   "steps": [
+    "Call 1098 or contact the District Child Protection Unit for sponsorship."
+   ],
+   "official_link": "https://missionvatsalya.wcd.gov.in/",
+   "helpline": "1098",
+   "mode": "offline",
+   "rules": {
+    "any_of": [
+     {
+      "flags_all": [
+       "child_under_6"
+      ]
+     },
+     {
+      "flags_all": [
+       "child_6_14"
+      ]
+     },
+     {
+      "flags_all": [
+       "girl_child_under_10"
+      ]
+     }
+    ],
+    "income_max": 300000
+   },
+   "tags": [
+    "child",
+    "orphan",
+    "1098",
+    "childline",
+    "बच्चा",
+    "بچہ"
+   ],
+   "legacy_ids": [],
+   "apply_link": "https://missionvatsalya.wcd.gov.in/",
+   "note": ""
+  },
+  {
+   "slug": "anganwadi",
+   "category": "women",
+   "kind": "kind",
+   "checked": "2026-06-30",
+   "name": {
+    "en": "Anganwadi services (Poshan 2.0)",
+    "hi": "आंगनवाड़ी सेवाएं (पोषण 2.0)",
+    "ur": "آنگن واڑی خدمات (پوشن 2.0)"
+   },
+   "short": {
+    "en": "Free nutrition, pre-school and health check-ups for young children and mothers.",
+    "hi": "छोटे बच्चों और माताओं के लिए मुफ्त पोषण, प्री-स्कूल और स्वास्थ्य जांच।",
+    "ur": "چھوٹے بچوں اور ماؤں کے لیے مفت غذا، پری اسکول اور صحت معائنہ۔"
+   },
+   "ministry": "Ministry of Women & Child Development",
+   "benefit": "Take-home ration or hot meals, growth monitoring, pre-school education, immunisation and referral services.",
+   "who": "Children under 6, pregnant women and breastfeeding mothers, and adolescent girls in some districts.",
+   "not_for": [],
+   "documents": [
+    "aadhaar",
+    "mcp_card"
+   ],
+   "steps": [
+    "Register at your nearest Anganwadi centre; track on the Poshan Tracker app."
+   ],
+   "official_link": "https://wcd.gov.in/",
+   "mode": "offline",
+   "rules": {
+    "any_of": [
+     {
+      "flags_all": [
+       "pregnant"
+      ]
+     },
+     {
+      "flags_all": [
+       "child_under_6"
+      ]
+     }
+    ]
+   },
+   "tags": [
+    "anganwadi",
+    "nutrition",
+    "poshan",
+    "आंगनवाड़ी",
+    "آنگن واڑی"
+   ],
+   "legacy_ids": [],
+   "helpline": "",
+   "apply_link": "https://wcd.gov.in/",
+   "note": ""
+  },
+  {
+   "slug": "adip",
+   "category": "disability",
+   "kind": "kind",
+   "checked": "2026-06-30",
+   "name": {
+    "en": "ADIP (Free aids & appliances)",
+    "hi": "एडीआईपी (मुफ्त सहायक उपकरण)",
+    "ur": "اے ڈی آئی پی (مفت معاون آلات)"
+   },
+   "short": {
+    "en": "Free or subsidised wheelchairs, hearing aids, tricycles and other aids.",
+    "hi": "मुफ्त या रियायती व्हीलचेयर, श्रवण यंत्र, ट्राइसाइकिल और अन्य उपकरण।",
+    "ur": "مفت یا رعایتی وہیل چیئر، سماعتی آلہ، ٹرائی سائیکل اور دیگر آلات۔"
+   },
+   "ministry": "Department of Empowerment of Persons with Disabilities",
+   "benefit": "Full cost of aids for monthly income up to ₹22,500 and 50% for ₹22,501 to ₹30,000; includes cochlear implants for young children.",
+   "who": "Persons with 40% or more disability.",
+   "not_for": [],
+   "documents": [
+    "aadhaar",
+    "disability",
+    "income",
+    "photo"
+   ],
+   "steps": [
+    "Attend an ADIP assessment camp or apply through ALIMCO / district disability office."
+   ],
+   "official_link": "https://depwd.gov.in/",
+   "mode": "offline",
+   "rules": {
+    "flags_all": [
+     "disability"
+    ],
+    "income_max": 360000
+   },
+   "tags": [
+    "wheelchair",
+    "hearing aid",
+    "tricycle",
+    "divyang",
+    "दिव्यांग",
+    "معذور"
+   ],
+   "legacy_ids": [],
+   "helpline": "",
+   "apply_link": "https://depwd.gov.in/",
+   "note": ""
+  },
+  {
+   "slug": "udid",
+   "category": "disability",
+   "kind": "service",
+   "checked": "2026-06-30",
+   "name": {
+    "en": "UDID card (Unique Disability ID)",
+    "hi": "यूडीआईडी कार्ड (विशिष्ट दिव्यांगता पहचान पत्र)",
+    "ur": "یو ڈی آئی ڈی کارڈ (منفرد معذوری شناخت)"
+   },
+   "short": {
+    "en": "One national disability certificate and ID card, valid for all schemes.",
+    "hi": "सभी योजनाओं के लिए मान्य एक राष्ट्रीय दिव्यांगता प्रमाणपत्र और पहचान पत्र।",
+    "ur": "تمام اسکیموں کے لیے درست ایک قومی معذوری سرٹیفکیٹ اور شناختی کارڈ۔"
+   },
+   "ministry": "Department of Empowerment of Persons with Disabilities",
+   "benefit": "Free card; no need to carry multiple certificates.",
+   "who": "Persons with disability.",
+   "not_for": [],
+   "documents": [
+    "aadhaar",
+    "photo",
+    "address"
+   ],
+   "steps": [
+    "Apply on swavlambancard.gov.in; attend the medical assessment at the district hospital."
+   ],
+   "official_link": "https://www.swavlambancard.gov.in/",
+   "rules": {
+    "flags_all": [
+     "disability"
+    ]
+   },
+   "tags": [
+    "udid",
+    "disability certificate",
+    "swavlamban",
+    "प्रमाणपत्र"
+   ],
+   "legacy_ids": [],
+   "helpline": "",
+   "apply_link": "https://www.swavlambancard.gov.in/",
+   "note": "",
+   "mode": "online"
+  },
+  {
+   "slug": "vayoshri",
+   "category": "disability",
+   "kind": "kind",
+   "checked": "2026-06-30",
+   "name": {
+    "en": "Rashtriya Vayoshri Yojana (Aids for seniors)",
+    "hi": "राष्ट्रीय वयोश्री योजना (बुज़ुर्गों के लिए उपकरण)",
+    "ur": "راشٹریہ ویوشری یوجنا (بزرگوں کے لیے آلات)"
+   },
+   "short": {
+    "en": "Free walking sticks, hearing aids, spectacles and wheelchairs for poor senior citizens.",
+    "hi": "गरीब बुज़ुर्गों को मुफ्त छड़ी, श्रवण यंत्र, चश्मा और व्हीलचेयर।",
+    "ur": "غریب بزرگوں کو مفت چھڑی، سماعتی آلہ، چشمہ اور وہیل چیئر۔"
+   },
+   "ministry": "Ministry of Social Justice & Empowerment",
+   "benefit": "Free physical aids and assisted-living devices at camps.",
+   "who": "Senior citizens aged 60+ from BPL families or with monthly income up to ₹15,000.",
+   "not_for": [],
+   "documents": [
+    "aadhaar",
+    "age",
+    "income",
+    "ration"
+   ],
+   "steps": [
+    "Register at a district camp (ALIMCO) or with the district social welfare office."
+   ],
+   "official_link": "https://socialjustice.gov.in/",
+   "helpline": "14567 (Elderline)",
+   "mode": "offline",
+   "rules": {
+    "age_min": 60,
+    "any_of": [
+     {
+      "flags_all": [
+       "ration_card"
+      ]
+     },
+     {
+      "income_max": 180000
+     }
+    ]
+   },
+   "tags": [
+    "senior",
+    "elderly",
+    "hearing aid",
+    "walking stick",
+    "बुज़ुर्ग",
+    "بزرگ",
+    "14567"
+   ],
+   "legacy_ids": [],
+   "apply_link": "https://socialjustice.gov.in/",
+   "note": ""
+  },
+  {
+   "slug": "pm-vikas",
+   "category": "minority",
+   "kind": "service",
+   "checked": "2026-06-30",
+   "name": {
+    "en": "PM VIKAS (Skills for minorities)",
+    "hi": "पीएम विकास (अल्पसंख्यकों के लिए कौशल)",
+    "ur": "پی ایم وکاس (اقلیتوں کے لیے ہنر)"
+   },
+   "short": {
+    "en": "Skill training, credit links and education support for minority communities and artisans.",
+    "hi": "अल्पसंख्यक समुदायों और कारीगरों के लिए कौशल प्रशिक्षण, ऋण जुड़ाव और शिक्षा सहायता।",
+    "ur": "اقلیتی برادریوں اور کاریگروں کے لیے ہنر کی تربیت، قرض تک رسائی اور تعلیمی مدد۔"
+   },
+   "ministry": "Ministry of Minority Affairs",
+   "benefit": "Skilling, women's leadership and entrepreneurship, school education support for dropouts and help for traditional crafts.",
+   "who": "People from the six notified minority communities.",
+   "not_for": [],
+   "documents": [
+    "aadhaar",
+    "self_declaration",
+    "marks",
+    "bank"
+   ],
+   "steps": [
+    "Check the Ministry of Minority Affairs website or your state minority welfare department for open batches."
+   ],
+   "official_link": "https://www.minorityaffairs.gov.in/",
+   "mode": "offline",
+   "rules": {
+    "minority": true
+   },
+   "tags": [
+    "minority",
+    "skills",
+    "vikas",
+    "अल्पसंख्यक",
+    "اقلیت"
+   ],
+   "legacy_ids": [],
+   "helpline": "",
+   "apply_link": "https://www.minorityaffairs.gov.in/",
+   "note": ""
+  },
+  {
+   "slug": "pm-janman",
+   "list_based": true,
+   "category": "minority",
+   "kind": "service",
+   "checked": "2026-06-30",
+   "name": {
+    "en": "PM-JANMAN (Particularly vulnerable tribal groups)",
+    "hi": "पीएम-जनमन (विशेष रूप से कमज़ोर जनजातीय समूह)",
+    "ur": "پی ایم جن من (خاص طور پر کمزور قبائلی گروہ)"
+   },
+   "short": {
+    "en": "Houses, roads, water, health and education for PVTG families.",
+    "hi": "पीवीटीजी परिवारों के लिए घर, सड़क, पानी, स्वास्थ्य और शिक्षा।",
+    "ur": "پی وی ٹی جی خاندانوں کے لیے گھر، سڑک، پانی، صحت اور تعلیم۔"
+   },
+   "ministry": "Ministry of Tribal Affairs",
+   "benefit": "Pucca houses (₹2 lakh per house), road links, piped water, mobile medical units, hostels, Anganwadis and saturation of ID documents and schemes.",
+   "who": "Families of the 75 Particularly Vulnerable Tribal Groups (PVTGs).",
+   "not_for": [],
+   "documents": [
+    "aadhaar",
+    "caste",
+    "bank"
+   ],
+   "steps": [
+    "Camps are held in PVTG habitations; contact the district tribal welfare office."
+   ],
+   "official_link": "https://tribal.nic.in/",
+   "mode": "offline",
+   "rules": {
+    "social_any": [
+     "st"
+    ]
+   },
+   "tags": [
+    "tribal",
+    "pvtg",
+    "adivasi",
+    "janman",
+    "आदिवासी"
+   ],
+   "legacy_ids": [],
+   "helpline": "",
+   "apply_link": "https://tribal.nic.in/",
+   "note": ""
+  },
+  {
+   "slug": "digilocker",
+   "category": "tools",
+   "legacy_ids": [
+    10
+   ],
+   "kind": "service",
+   "checked": "2026-06-30",
+   "name": {
+    "en": "DigiLocker (Documents on your phone)",
+    "hi": "डिजीलॉकर (दस्तावेज़ आपके फ़ोन में)",
+    "ur": "ڈیجی لاکر (دستاویزات آپ کے فون میں)"
+   },
+   "short": {
+    "en": "Free official digital copies of Aadhaar, mark sheets, licences and more.",
+    "hi": "आधार, अंकपत्र, लाइसेंस आदि की मुफ्त आधिकारिक डिजिटल प्रतियां।",
+    "ur": "آدھار، مارک شیٹ، لائسنس وغیرہ کی مفت سرکاری ڈیجیٹل کاپیاں۔"
+   },
+   "ministry": "Ministry of Electronics & IT (Digital India)",
+   "benefit": "Legally valid digital documents you can share with scheme portals, so you upload fewer papers.",
+   "who": "Everyone with an Aadhaar-linked mobile number.",
+   "not_for": [],
+   "documents": [
+    "aadhaar",
+    "mobile"
+   ],
+   "steps": [
+    "Sign up on digilocker.gov.in or the DigiLocker app.",
+    "Pull documents from issuers like CBSE, transport and income tax."
+   ],
+   "official_link": "https://www.digilocker.gov.in/",
+   "tags": [
+    "digilocker",
+    "documents",
+    "digital india",
+    "दस्तावेज़",
+    "دستاویز"
+   ],
+   "rules": {},
+   "helpline": "",
+   "apply_link": "https://www.digilocker.gov.in/",
+   "note": "",
+   "mode": "online"
+  }
+ ]
+}

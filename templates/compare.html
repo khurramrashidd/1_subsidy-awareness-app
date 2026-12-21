@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+{% from "_icons.html" import icon %}
+{% block title %}{{ t('compare_title') }} · {{ APP_NAME }}{% endblock %}
+{% block content %}
+<section class="pagehead"><div class="wrap"><h1>{{ t('compare_title') }}</h1><p class="lead">{{ t('compare_sub') }}</p></div></section>
+<div class="wrap section">
+  {% if items|length < 1 %}
+  <div class="empty"><p>{{ t('compare_empty') }}</p><a class="btn" href="/schemes">{{ t('nav_schemes') }}</a></div>
+  {% else %}
+  <div class="table-scroll">
+  <table class="compare">
+    <thead><tr><th scope="col"></th>{% for s in items %}<th scope="col"><a href="/scheme/{{ s.slug }}">{{ tr(s, 'name') }}</a><small>{{ tr(s, 'short') }}</small></th>{% endfor %}</tr></thead>
+    <tbody>
+      <tr><th scope="row">{{ t('row_category') }}</th>{% for s in items %}<td>{{ t('cat_' ~ s.category) }}</td>{% endfor %}</tr>
+      <tr><th scope="row">{{ t('row_kind') }}</th>{% for s in items %}<td>{{ t('kind_' ~ s.kind) }}</td>{% endfor %}</tr>
+      <tr><th scope="row">{{ t('sec_benefit') }}</th>{% for s in items %}<td lang="en" dir="ltr">{{ s.benefit }}</td>{% endfor %}</tr>
+      <tr><th scope="row">{{ t('sec_who') }}</th>{% for s in items %}<td lang="en" dir="ltr">{{ s.who }}</td>{% endfor %}</tr>
+      <tr><th scope="row">{{ t('sec_not_for') }}</th>{% for s in items %}<td lang="en" dir="ltr">{{ s.not_for|join('; ') if s.not_for else '-' }}</td>{% endfor %}</tr>
+      <tr><th scope="row">{{ t('sec_documents') }}</th>{% for s in items %}<td><ul class="dash">{% for d in s.documents %}<li>{{ t('doc_' ~ d) }}</li>{% endfor %}</ul></td>{% endfor %}</tr>
+      <tr><th scope="row">{{ t('row_mode') }}</th>{% for s in items %}<td>{{ t('mode_' ~ s.mode) }}</td>{% endfor %}</tr>
+      <tr><th scope="row">{{ t('helpline') }}</th>{% for s in items %}<td>{{ s.helpline or '-' }}</td>{% endfor %}</tr>
+      <tr><th scope="row">{{ t('last_checked') }}</th>{% for s in items %}<td>{{ s.checked }}</td>{% endfor %}</tr>
+      <tr><th scope="row"></th>{% for s in items %}<td><a class="btn btn-small" href="{{ s.apply_link }}" rel="noopener" target="_blank">{{ t('apply_now') }} {{ icon('external', 14) }}</a></td>{% endfor %}</tr>
+    </tbody>
+  </table>
+  </div>
+  <p class="row"><a class="btn btn-ghost" href="/checklist.pdf?s={{ items|map(attribute='slug')|join(',') }}&lang={{ lang }}">{{ icon('download', 18) }} {{ t('res_pdf') }}</a></p>
+  {% endif %}
+</div>
+{% endblock %}

@@ -1,0 +1,9 @@
+# SubsidySaathi - Flask web app + MCP server. Python 3.11-3.13 (3.12 on Render via .python-version).
+Flask>=3.1,<4
+gunicorn>=23
+httpx>=0.27
+rapidfuzz>=3.9
+fpdf2>=2.8
+uharfbuzz>=0.40
+mcp>=2.3,<3
+firebase-admin>=6.5  # optional shared "sdg" Firebase: Firestore + Google sign-in

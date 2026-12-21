@@ -1,0 +1,65 @@
+{% from "_icons.html" import icon %}
+{# Eligibility form, 3 steps. profile = eligibility.Profile or None (prefill). #}
+{% set p = profile %}
+<form class="wizard" method="post" action="/check" data-wizard>
+  <div class="progress" aria-hidden="true"><span data-progress></span></div>
+  <fieldset class="step" data-step="1">
+    <legend><small data-step-label>{{ t('step_n', n=1) }}</small>{{ t('step_about') }}</legend>
+    <label class="field">{{ t('f_age') }}
+      <input type="number" name="age" min="0" max="120" inputmode="numeric" value="{{ p.age if p and p.age is not none else '' }}">
+    </label>
+    <div class="field"><span>{{ t('f_gender') }}</span>
+      <div class="seg">
+        {% for v in ['female', 'male', 'other'] %}<label><input type="radio" name="gender" value="{{ v }}" {{ 'checked' if p and p.gender == v }}><span>{{ t('gender_' ~ v) }}</span></label>{% endfor %}
+        <label><input type="radio" name="gender" value="" {{ 'checked' if not p or not p.gender }}><span>{{ t('not_say') }}</span></label>
+      </div>
+    </div>
+    <div class="field"><span>{{ t('f_area') }}</span>
+      <div class="seg">
+        {% for v in ['rural', 'urban'] %}<label><input type="radio" name="area" value="{{ v }}" {{ 'checked' if p and p.area == v }}><span>{{ t('area_' ~ v) }}</span></label>{% endfor %}
+      </div>
+    </div>
+    <label class="field">{{ t('f_income') }}
+      <input type="number" name="income" min="0" step="1000" inputmode="numeric" value="{{ p.income if p and p.income is not none else '' }}" data-income>
+      <small class="muted">{{ t('f_income_help') }}</small>
+    </label>
+    <div class="chips">{% for v in income_chips %}<button type="button" class="chip" data-income-chip="{{ v }}">≤ ₹{{ lakh(v) }}</button>{% endfor %}</div>
+    <div class="field"><span>{{ t('f_social') }}</span>
+      <div class="seg">
+        {% for v in ['general', 'obc', 'sc', 'st'] %}<label><input type="radio" name="social" value="{{ v }}" {{ 'checked' if p and p.social == v }}><span>{{ t('social_' ~ v) }}</span></label>{% endfor %}
+        <label><input type="radio" name="social" value="" {{ 'checked' if not p or not p.social }}><span>{{ t('not_say') }}</span></label>
+      </div>
+    </div>
+    <label class="checkline"><input type="checkbox" name="minority" value="1" {{ 'checked' if p and p.minority }}> {{ t('f_minority') }}</label>
+  </fieldset>
+
+  <fieldset class="step" data-step="2">
+    <legend><small data-step-label>{{ t('step_n', n=2) }}</small>{{ t('step_work') }}</legend>
+    <div class="field"><span>{{ t('f_roles') }}</span>
+      <div class="tickgrid">
+        {% for r in roles %}<label><input type="checkbox" name="roles" value="{{ r }}" {{ 'checked' if p and p.roles and r in p.roles }}><span>{{ t('role_' ~ r) }}</span></label>{% endfor %}
+      </div>
+    </div>
+    <div class="field"><span>{{ t('f_study') }}</span>
+      <div class="seg">
+        {% for v in ['none', 'school_1_8', 'school_9_12', 'college'] %}<label><input type="radio" name="study" value="{{ v }}" {{ 'checked' if (p and p.study == v) or (v == 'none' and (not p or not p.study)) }}><span>{{ t('study_' ~ v) }}</span></label>{% endfor %}
+      </div>
+    </div>
+  </fieldset>
+
+  <fieldset class="step" data-step="3">
+    <legend><small data-step-label>{{ t('step_n', n=3) }}</small>{{ t('step_home') }}</legend>
+    <div class="field"><span>{{ t('f_flags') }}</span>
+      <div class="tickgrid">
+        {% for f in flags %}<label><input type="checkbox" name="flags" value="{{ f }}" {{ 'checked' if p and f in p.flags }}><span>{{ t('flag_' ~ f) }}</span></label>{% endfor %}
+      </div>
+    </div>
+    <p class="privacy">{{ icon('security', 18) }} {{ t('privacy_note') }}</p>
+  </fieldset>
+
+  <div class="wizard-nav">
+    <button class="btn btn-ghost" type="button" data-prev hidden>{{ t('prev') }}</button>
+    <button class="btn" type="button" data-next>{{ t('next') }} {{ icon('arrow', 18, 'flip-rtl') }}</button>
+    <button class="btn btn-amber" type="submit" data-submit>{{ icon('check', 18) }} {{ t('see_results') }}</button>
+  </div>
+</form>

@@ -1,0 +1,67 @@
+{% extends "base.html" %}
+{% from "_icons.html" import icon %}
+{% block title %}{{ t('admin_title') }} · {{ APP_NAME }}{% endblock %}
+{% block content %}
+<section class="pagehead"><div class="wrap"><h1>{{ t('admin_title') }}</h1>
+  <p class="lead">{{ t('storage_firestore') if storage == 'firestore' else t('storage_sqlite') }}</p></div></section>
+<div class="wrap section admin">
+  <ul class="stat-row stat-row-4">
+    <li><b>{{ totals.open_reports }}</b><span>{{ t('admin_open_reports') }}</span></li>
+    <li><b>{{ totals.helpful }}</b><span>{{ t('admin_helpful') }}</span></li>
+    <li><b>{{ totals.not_helpful }}</b><span>{{ t('admin_not_helpful') }}</span></li>
+    <li><b>{{ users if users is not none else '-' }}</b><span>{{ t('admin_users') }}</span></li>
+  </ul>
+
+  {% if flagged %}
+  <section class="block">
+    <h2>{{ t('admin_flagged') }}</h2>
+    <ol class="flagged">{% for slug, n in flagged %}<li><a href="/scheme/{{ slug }}">{{ tr(names[slug], 'name') if slug in names else slug }}</a> <b class="badge-count">{{ n }}</b></li>{% endfor %}</ol>
+  </section>
+  {% endif %}
+
+  <form class="row admin-filter" method="get" action="/admin">
+    <select name="kind" aria-label="{{ t('admin_kind') }}" onchange="this.form.submit()">
+      <option value="">{{ t('admin_kind') }}: {{ t('admin_all') }}</option>
+      <option value="wrong_info" {{ 'selected' if kind == 'wrong_info' }}>{{ t('feedback_wrong') }}</option>
+      <option value="helpful" {{ 'selected' if kind == 'helpful' }}>{{ t('admin_helpful') }}</option>
+      <option value="not_helpful" {{ 'selected' if kind == 'not_helpful' }}>{{ t('admin_not_helpful') }}</option>
+    </select>
+    <select name="status" aria-label="{{ t('admin_status') }}" onchange="this.form.submit()">
+      <option value="">{{ t('admin_status') }}: {{ t('admin_all') }}</option>
+      <option value="new" {{ 'selected' if status == 'new' }}>{{ t('status_new') }}</option>
+      <option value="done" {{ 'selected' if status == 'done' }}>{{ t('status_done') }}</option>
+    </select>
+    <noscript><button class="btn btn-small" type="submit">{{ t('search_btn') }}</button></noscript>
+  </form>
+
+  {% if rows %}
+  <div class="table-scroll">
+  <table class="admin-table">
+    <thead><tr><th>{{ t('admin_when') }}</th><th>{{ t('admin_scheme') }}</th><th>{{ t('admin_kind') }}</th><th>{{ t('admin_message') }}</th><th>{{ t('admin_status') }}</th><th></th></tr></thead>
+    <tbody>
+    {% for f in rows %}
+      <tr class="{{ 'is-done' if f.status == 'done' }}">
+        <td class="nowrap" dir="ltr">{{ f.created[:16]|replace('T', ' ') }}</td>
+        <td><a href="/scheme/{{ f.slug }}">{{ tr(names[f.slug], 'name') if f.slug in names else f.slug }}</a></td>
+        <td><span class="kind-tag kind-{{ f.kind }}">{{ t('feedback_wrong') if f.kind == 'wrong_info' else (t('admin_helpful') if f.kind == 'helpful' else t('admin_not_helpful')) }}</span></td>
+        <td class="msg-cell">{{ f.message or '-' }} <small class="muted">({{ f.lang }})</small></td>
+        <td>{{ t('status_done') if f.status == 'done' else t('status_new') }}</td>
+        <td class="nowrap">
+          <form method="post" action="/admin/feedback" class="inline">
+            <input type="hidden" name="csrf" value="{{ csrf_token() }}"><input type="hidden" name="id" value="{{ f.id }}">
+            <input type="hidden" name="back" value="{{ request.full_path }}">
+            {% if f.status == 'done' %}<button class="chipbtn" name="action" value="new">{{ t('admin_reopen') }}</button>
+            {% else %}<button class="chipbtn" name="action" value="done">{{ t('admin_mark_done') }}</button>{% endif %}
+            <button class="chipbtn chip-danger" name="action" value="delete">{{ t('admin_delete') }}</button>
+          </form>
+        </td>
+      </tr>
+    {% endfor %}
+    </tbody>
+  </table>
+  </div>
+  {% else %}
+  <div class="empty"><p>{{ t('admin_empty') }}</p></div>
+  {% endif %}
+</div>
+{% endblock %}

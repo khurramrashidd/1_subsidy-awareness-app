@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% from "_icons.html" import icon %}
+{% block title %}{{ title }} · {{ APP_NAME }}{% endblock %}
+{% block content %}
+<div class="wrap narrow section center errorpage">
+  <p class="bigcode">{{ code }}</p>
+  <h1>{{ title }}</h1>
+  <p>{{ text }}</p>
+  <form class="searchbox" action="/schemes" method="get"><label class="sr" for="eq">{{ t('search_btn') }}</label><input id="eq" name="q" placeholder="{{ t('search_placeholder') }}"><button class="btn btn-amber">{{ t('search_btn') }}</button></form>
+  <p><a class="btn btn-ghost" href="/">{{ t('go_home') }}</a></p>
+</div>
+{% endblock %}

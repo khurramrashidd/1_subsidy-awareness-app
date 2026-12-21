@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+{% from "_icons.html" import icon %}
+{% block title %}{{ t('about_title') }} · {{ APP_NAME }}{% endblock %}
+{% block content %}
+<section class="pagehead"><div class="wrap"><h1>{{ t('about_title') }}</h1><p class="lead">{{ t('about_what_d') }}</p></div></section>
+<div class="wrap section about">
+  <section class="block">
+    <h2>{{ t('about_data_t') }}</h2>
+    <p>{{ t('about_data_d') }}</p>
+    <p class="muted">{{ t('footer_updated', d=data_updated) }} · {{ t('results_count', n=total) }}</p>
+  </section>
+
+  <section class="block" id="sdg">
+    <h2>{{ t('about_sdg_title') }}</h2>
+    <div class="sdg-cards">
+      {% for s in SDGS %}
+      <a class="sdg-card" style="--sdg: {{ s.color }}" href="https://sdgs.un.org/goals/goal{{ s.n }}" rel="noopener" target="_blank">
+        <b>{{ s.n }}</b><h3>{{ t(s.title) }}</h3><p>{{ t(s.text) }}</p>
+      </a>
+      {% endfor %}
+    </div>
+  </section>
+
+  <section class="block"><h2>{{ t('about_ai_t') }}</h2><p>{{ t('about_ai_d') }}</p></section>
+  <section class="block"><h2>{{ t('about_privacy_t') }}</h2><p>{{ t('about_privacy_d') }}</p></section>
+  <section class="block"><h2>{{ t('about_dev_t') }}</h2><p>{{ t('about_dev_d') }}</p><a class="btn btn-small" href="/developers">{{ icon('code', 16) }} {{ t('nav_api') }}</a></section>
+  <section class="block notice"><div><h2>{{ t('disclaimer_t') }}</h2><p>{{ t('disclaimer') }}</p></div></section>
+
+  <section class="block by">
+    <img src="/static/img/ibtidaa-logo-card.png" alt="Ibtidaa Tech" width="200" height="74" loading="lazy">
+    <div>
+      <h2>{{ t('about_by') }}</h2>
+      <p lang="en" dir="ltr">{{ COMPANY.mission }}</p>
+      <p><a href="{{ COMPANY.website }}" rel="noopener" target="_blank">{{ COMPANY.website }}</a> · <a href="mailto:{{ COMPANY.email }}">{{ COMPANY.email }}</a></p>
+      <p class="small muted">{{ AUTHOR.name }} · <a href="{{ AUTHOR.github }}" rel="noopener" target="_blank">GitHub</a> · <a href="{{ AUTHOR.linkedin }}" rel="noopener" target="_blank">LinkedIn</a></p>
+    </div>
+  </section>
+</div>
+{% endblock %}
