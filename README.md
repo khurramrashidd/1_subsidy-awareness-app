@@ -259,3 +259,8 @@ state schemes use [myScheme](https://www.myscheme.gov.in/).
   [LinkedIn](https://www.linkedin.com/in/khurramrashidd)
 - Fonts: Noto Sans, Noto Sans Devanagari and Noto Naskh Arabic (SIL Open Font License, see `assets/fonts/OFL.txt`).
 - Scheme facts: official Government of India portals and PIB releases, linked from every scheme.
+
+## Licence
+
+© 2026 Ibtidaa Tech. All rights reserved. The code is here to read. To use, copy or change it, ask ibtidaatech@gmail.com
+first. Parts made by others keep their own licences. See [LICENSE](LICENSE).
